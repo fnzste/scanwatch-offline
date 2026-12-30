@@ -53,6 +53,8 @@ object Workouts {
         WorkoutType(9, "Kitesurfen", 1, 72),
         WorkoutType(10, "Windsurfen", 1, 72),
         WorkoutType(25, "Wasserball", 1, 80),
-    ],
-    
+        WorkoutType(36, "Sonstiges", 1, 0),
+    )
+    private val byId = ALL.associateBy { it.id }
+    fun byId(id: Long): WorkoutType = byId[id] ?: WorkoutType(id, "Training $id")
 }
