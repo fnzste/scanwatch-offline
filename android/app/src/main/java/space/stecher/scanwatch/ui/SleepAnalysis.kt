@@ -670,7 +670,6 @@ private fun RegularityChart(nights: List<Sleep.Night>) {
             drawText(d, topLeft = Offset(cx - d.size.width / 2, size.height - d.size.height))
         }
     }
-    }
 }
 
 /** Stacked bar deep / REM / light with duration and share per phase (Withings "Tiefe"). */
