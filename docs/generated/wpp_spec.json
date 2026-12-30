@@ -1,0 +1,6133 @@
+{
+ "commands": {
+  "CMD_ACCELEROMETER_START_MEASURE": 2511,
+  "CMD_ACCELEROMETER_STOP_MEASURE": 2512,
+  "CMD_ADC": 523,
+  "CMD_ALARM_GET": 290,
+  "CMD_ALARM_SET": 283,
+  "CMD_ALGO_PARAM_SET": 2474,
+  "CMD_AMAZON_AUTH_CODE": 2394,
+  "CMD_AMAZON_CODE_CHALLENGE_REQUEST": 2396,
+  "CMD_ANS_GET": 2372,
+  "CMD_ANS_SET": 2373,
+  "CMD_APP_CAPABILITIES": 2445,
+  "CMD_APP_IS_ALIVE": 2412,
+  "CMD_AS6221_MEASURE": 2473,
+  "CMD_ASSOCIATION_KEYS_SET": 308,
+  "CMD_AUDIOTEST": 520,
+  "CMD_BACKLIGHT": 514,
+  "CMD_BATTERY_PERCENT": 261,
+  "CMD_BATTERY_STATUS": 1284,
+  "CMD_BLE_INFO": 2504,
+  "CMD_BLE_SHELL": 2413,
+  "CMD_BLE_SHELL_CHALLENGE": 2414,
+  "CMD_BODY_VASISTAS_GET": 2344,
+  "CMD_BOOTSTRAP_REBOOT": 2444,
+  "CMD_BOOTSTRAP_REDIRECT": 2443,
+  "CMD_BOOT_COUNT_GET": 2384,
+  "CMD_BREATHE_CONFIG_SET": 2456,
+  "CMD_CACHE_INVALIDATE": 2410,
+  "CMD_CALIBRATION_GET": 2350,
+  "CMD_CALIBRATION_SET": 2349,
+  "CMD_CAPTURE_MODE_START": 304,
+  "CMD_CHANNEL_MASK": 49152,
+  "CMD_CHANNEL_MASTER_REQUEST": 0,
+  "CMD_CHANNEL_SLAVE_REQUEST": 16384,
+  "CMD_CLASSIFICATION_REGION_GET": 333,
+  "CMD_CLASSIFICATION_REGION_SET": 334,
+  "CMD_CLEANSING_MODE": 2485,
+  "CMD_CLOSE": 303,
+  "CMD_COMM_SUPPORT": 281,
+  "CMD_CONNECT_REASON": 273,
+  "CMD_COVID_INFO_GET": 2437,
+  "CMD_COVID_INFO_SET": 2436,
+  "CMD_COVID_REPORT_GET": 2438,
+  "CMD_CUSTOMIZATION_ID": 2368,
+  "CMD_CUSTO_SCREEN_SET": 338,
+  "CMD_CYCLE_TRACKING_GET_MANUAL_LOG_START_OF_MENSTRUATION": 2492,
+  "CMD_CYCLE_TRACKING_SET_CYCLES": 2489,
+  "CMD_DAC": 522,
+  "CMD_DBLIB_DUMP": 278,
+  "CMD_DEBUG_DUMP": 280,
+  "CMD_DEBUG_DUMP_ACK": 309,
+  "CMD_DEBUG_SET": 279,
+  "CMD_DEMO_START": 285,
+  "CMD_DEMO_STOP": 288,
+  "CMD_DEVICE_CHALLENGE": 2482,
+  "CMD_DIGITAL_CROWN_CALIB": 2433,
+  "CMD_DISCONNECT": 272,
+  "CMD_DISCONNECT_AND_FAST_ADV": 2323,
+  "CMD_DISPLAYED_DELTA_GET": 2399,
+  "CMD_DISPLAYED_DELTA_SET": 2401,
+  "CMD_DISPLAYED_INFO_GET": 2464,
+  "CMD_DISPLAY_PREFS_GET": 2340,
+  "CMD_DISPLAY_PREFS_SET": 2341,
+  "CMD_DUMP": 528,
+  "CMD_ECG_DETECTION_TEST": 2426,
+  "CMD_ECG_TEST": 2425,
+  "CMD_ERROR": 256,
+  "CMD_ETH_CONNECT": 266,
+  "CMD_ETH_SETTINGS": 268,
+  "CMD_EVENTS_DEL": 2452,
+  "CMD_EVENTS_GET_V2": 2451,
+  "CMD_FACTORY_BATTERY_STATE": 2428,
+  "CMD_FACTORY_MODE_GET": 2415,
+  "CMD_FACTORY_MODE_SET": 2416,
+  "CMD_FACTORY_PROBE": 310,
+  "CMD_FACTORY_RESET": 291,
+  "CMD_FACTORY_TEST": 2483,
+  "CMD_FACTORY_TEST_GET": 2484,
+  "CMD_FEATURE_MASK_GET": 305,
+  "CMD_FEATURE_MASK_SET": 306,
+  "CMD_FEATURE_TAGS_SET": 2499,
+  "CMD_FEATURE_TAGS_SET_DEPRECATED": 2435,
+  "CMD_FEATURE_TAGS_SET_DEPRECATED_V2": 2439,
+  "CMD_FLUX_SENSOR_MEASURE": 2480,
+  "CMD_FRICTION_LONG_TEST": 2397,
+  "CMD_FRICTION_TEST": 2337,
+  "CMD_FW_AVAILABLE": 2407,
+  "CMD_GATEWAY_MAC_GET": 2455,
+  "CMD_GET_ALARM": 293,
+  "CMD_GET_ALARM_DELAY": 2332,
+  "CMD_GET_ALARM_ENABLED": 2330,
+  "CMD_GET_ALARM_SETTINGS": 298,
+  "CMD_GET_CONSUMABLE_DEVICE_INFO_FROM_DEVICE": 2466,
+  "CMD_GET_HOME_SCREEN": 2354,
+  "CMD_GET_HR": 2343,
+  "CMD_GET_LAMP_STATUS": 2318,
+  "CMD_GET_LIGHT_SENSOR": 2352,
+  "CMD_GET_LIVE_HR": 2376,
+  "CMD_GET_LUMINOSITY_LEVEL": 2370,
+  "CMD_GET_MULTI_ALARM": 326,
+  "CMD_GET_PRESSURE_TEMPERATURE": 329,
+  "CMD_GET_RESPONSIVE_LIGHT": 2328,
+  "CMD_GET_RT_ENV_MEASURE": 2339,
+  "CMD_GET_SPORT_MODE": 2371,
+  "CMD_GET_SYMPTOMS": 2488,
+  "CMD_GET_TRACKER_WEAR_POS": 336,
+  "CMD_GET_UDI": 2429,
+  "CMD_GET_WSD_SETTINGS": 2320,
+  "CMD_GLANCE_GET": 2427,
+  "CMD_GLANCE_SET": 2417,
+  "CMD_GLYPH_GET": 2403,
+  "CMD_GPIO": 516,
+  "CMD_GREENTEG_INTEGRATION_FACTOR_DEL": 2506,
+  "CMD_GREENTEG_INTEGRATION_FACTOR_GET": 2503,
+  "CMD_GREENTEG_INTEGRATION_FACTOR_SET": 2502,
+  "CMD_GREENTEG_PARAMETER_DEL": 2510,
+  "CMD_GREENTEG_PARAMETER_GET": 2509,
+  "CMD_GREENTEG_PARAMETER_SET": 2508,
+  "CMD_GREENTEG_SENSITIVITY_BIN_DEL": 2507,
+  "CMD_GREENTEG_SENSITIVITY_BIN_GET": 2491,
+  "CMD_GREENTEG_SENSITIVITY_BIN_SET": 2486,
+  "CMD_HANDS_CAL_CANCEL": 2422,
+  "CMD_HANDS_CAL_START": 286,
+  "CMD_HANDS_CAL_STOP": 287,
+  "CMD_HANDS_MOVE": 284,
+  "CMD_HAND_UNBLOCK_TRACKER": 2418,
+  "CMD_HR_AUTO_ALGORITHM_GET": 313,
+  "CMD_HR_AUTO_ALGORITHM_SET": 312,
+  "CMD_HR_MEASURE": 2434,
+  "CMD_HWA03_RH_GET": 314,
+  "CMD_IAP_RWCI": 530,
+  "CMD_IFSTATE": 267,
+  "CMD_INACTIVITY_CFG_GET": 2458,
+  "CMD_INACTIVITY_CFG_SET": 2457,
+  "CMD_INSTALL_MODE_GET": 2461,
+  "CMD_INSTALL_MODE_SET": 2462,
+  "CMD_LCD": 515,
+  "CMD_LOCALE_GET": 324,
+  "CMD_LOCALE_SET": 282,
+  "CMD_LOCAL_EVENT_NOTIFY": 2459,
+  "CMD_LOCAL_NOTIFICATIONS_CONFIG_GET": 2449,
+  "CMD_LOCAL_NOTIFICATIONS_CONFIG_SET": 2448,
+  "CMD_MAX8614X_FACTORY_STATS_START": 2431,
+  "CMD_MAX8614X_FACTORY_STATS_STOP": 2432,
+  "CMD_MAX8617X_FACTORY_STATS_START": 2470,
+  "CMD_MAX8617X_FACTORY_STATS_STOP": 2471,
+  "CMD_MAX8619X_FACTORY_TEST_START": 2514,
+  "CMD_MAX8619X_FACTORY_TEST_STOP": 2515,
+  "CMD_MCP3422_MEASURE": 2472,
+  "CMD_MCU_TEMP_CAL_GET": 2348,
+  "CMD_MCU_TEMP_CAL_SET": 2347,
+  "CMD_MEASURE_LIVE_DATA": 2421,
+  "CMD_MEASURE_START": 2419,
+  "CMD_MEASURE_STOP": 2420,
+  "CMD_MTU_EXCH": 341,
+  "CMD_NETUPDATE_REBOOT": 1041,
+  "CMD_NETUPDATE_START": 1040,
+  "CMD_NO2_CAL": 2395,
+  "CMD_NOTIFICATION_APP_ENABLED_GET": 2405,
+  "CMD_NOTIFICATION_APP_ENABLED_SET": 2406,
+  "CMD_NOTIFICATION_GET": 2404,
+  "CMD_NOTIFY_MEASURE_PROCESS_STEP": 332,
+  "CMD_PERSO": 517,
+  "CMD_PLS_GET": 299,
+  "CMD_PLS_LIST": 302,
+  "CMD_PLS_RM": 301,
+  "CMD_PLS_SET": 300,
+  "CMD_PROBE": 257,
+  "CMD_PROBESCAN": 262,
+  "CMD_PROBE_CHALLENGE": 296,
+  "CMD_PUSH_BUTTON_TEST": 2513,
+  "CMD_RAW_DATA": 343,
+  "CMD_RAW_DATA_STREAM_CONTROL": 2400,
+  "CMD_REBOOT": 337,
+  "CMD_REMOTE_NOTIFICATIONS_CONFIG_GET": 2353,
+  "CMD_REMOTE_NOTIFICATIONS_CONFIG_SET": 2345,
+  "CMD_REQUEST_FW_CHUNK": 2408,
+  "CMD_REQUEST_FW_CHUNK_CRC": 2409,
+  "CMD_RESTART_TO_UPDATE": 294,
+  "CMD_RTC": 527,
+  "CMD_RUN_PARAMETERS_SET": 2336,
+  "CMD_SCALE_MEDAPP_USER_INFO": 307,
+  "CMD_SCALE_SESSION": 269,
+  "CMD_SCREEN_LIST_SET": 1292,
+  "CMD_SCREEN_SETTINGS_GET": 1293,
+  "CMD_SCREEN_STATE_SET": 2398,
+  "CMD_SECURE_FWUPDATE_SIGN": 2498,
+  "CMD_SECURE_FWUPDATE_START": 2497,
+  "CMD_SELFTEST": 529,
+  "CMD_SEND_CONSUMABLE_DEVICE_INFO_TO_APP": 2467,
+  "CMD_SEND_ENV_MEASURE": 2338,
+  "CMD_SENSOR_ID_SET": 311,
+  "CMD_SETUP_OK": 275,
+  "CMD_SET_ALARM": 292,
+  "CMD_SET_ALARM_ENABLED": 2331,
+  "CMD_SET_BLE_LINK_STATUS": 2322,
+  "CMD_SET_CLOCK_MODE": 2314,
+  "CMD_SET_HOME_SCREEN": 2351,
+  "CMD_SET_LAMP_STATUS": 2317,
+  "CMD_SET_LUMINOSITY_LEVEL": 2369,
+  "CMD_SET_MULTI_ALARM": 325,
+  "CMD_SET_REMOTE_ID": 2375,
+  "CMD_SET_RESPONSIVE_LIGHT": 2327,
+  "CMD_SET_SYMPTOMS": 2487,
+  "CMD_SET_TAPPING": 2333,
+  "CMD_SET_TIME": 289,
+  "CMD_SET_TRACKER_WEAR_POS": 335,
+  "CMD_SET_WSD_SETTINGS": 2319,
+  "CMD_SHORTCUT_GET": 2450,
+  "CMD_SHORTCUT_SET": 2441,
+  "CMD_SIGNAL_GET": 2393,
+  "CMD_SKIN_TEMPERATURE_MEASURE": 2481,
+  "CMD_SLEEP_ACTIVITY_GET": 2391,
+  "CMD_SN19020X6_MEASURE": 2479,
+  "CMD_SPIFLASH": 526,
+  "CMD_SPI_FLASH": 2386,
+  "CMD_SPOTIFY_PRESET": 2329,
+  "CMD_STANDBY": 518,
+  "CMD_START_INSTALL_CARTRIDGE": 2468,
+  "CMD_START_RINSING": 2505,
+  "CMD_STOP_INSTALL_CARTRIDGE": 2469,
+  "CMD_STORED_MEASURE": 271,
+  "CMD_STORED_MEASURE_SIGNAL_DEL": 328,
+  "CMD_STORED_MEASURE_SIGNAL_GET": 327,
+  "CMD_STRIP_COUNT_GET": 2463,
+  "CMD_STRIP_MEAS_START": 2460,
+  "CMD_SWAP_VASISTAS_GET": 2402,
+  "CMD_SWIM_PARAMETERS_SET": 2326,
+  "CMD_SWIM_STATUS_SET": 2334,
+  "CMD_SYNC_OK": 277,
+  "CMD_SYNC_REQUEST": 321,
+  "CMD_TEST_MODE_TIME": 295,
+  "CMD_TEST_SCREEN_SET": 2411,
+  "CMD_THRESHOLDS_GET": 2447,
+  "CMD_THRESHOLDS_SET": 2446,
+  "CMD_TIME_COUNTERS_GET": 2385,
+  "CMD_TIME_GET": 1291,
+  "CMD_TIME_SET": 1281,
+  "CMD_TLS_CLOSE": 2465,
+  "CMD_TLS_SNI": 2495,
+  "CMD_TLS_SNI_VERSION_1": 1,
+  "CMD_TLS_SNI_VERSION_2": 2,
+  "CMD_TMP117_MEASURE": 2478,
+  "CMD_TRACE": 263,
+  "CMD_TRACKER_GOAL_SET": 1290,
+  "CMD_TRACKER_HISTORY_SET": 2493,
+  "CMD_TRACKER_MOVE_HANDS_GET": 2476,
+  "CMD_TRACKER_MOVE_HANDS_SET": 2475,
+  "CMD_TRACKER_SLEEP_DURATION_SET": 2494,
+  "CMD_TRACKER_USER_GET": 1283,
+  "CMD_TRACKER_USER_SET": 1282,
+  "CMD_TRUSTED_CONTACTS_ALERT": 2387,
+  "CMD_UNKNOWN_DATA_GET": 2377,
+  "CMD_UPDATE_ALARM": 297,
+  "CMD_UPDATE_USER_INFO": 276,
+  "CMD_UP_FIRMWARE_ACK": 1026,
+  "CMD_UP_FIRMWARE_REBOOT": 1027,
+  "CMD_UP_FIRMWARE_START": 1025,
+  "CMD_USER_ACTION": 2374,
+  "CMD_USER_UNIT": 274,
+  "CMD_VASISTAS_GET": 2424,
+  "CMD_VASISTAS_GET_BACKGROUND": 2324,
+  "CMD_VIBRATOR": 2490,
+  "CMD_VIBRATOR_PATTERN_GET": 2388,
+  "CMD_VIBRATOR_PATTERN_GET_PATTERNS": 2390,
+  "CMD_VIBRATOR_PATTERN_SET": 2389,
+  "CMD_WALK_PARAMETERS_SET": 2335,
+  "CMD_WAM_AUTO_SLEEP": 1289,
+  "CMD_WAM_AUTO_SLEEP_GET": 2342,
+  "CMD_WAM_DISPLAYED_INFO_GET": 1285,
+  "CMD_WAM_RAW_DATA_GET": 1287,
+  "CMD_WAM_SCREENS_LIST": 1288,
+  "CMD_WAM_SCREENS_LIST_GET": 2423,
+  "CMD_WAM_VASISTAS_GET": 1286,
+  "CMD_WEIGHTTEST": 521,
+  "CMD_WIFI_ANT": 513,
+  "CMD_WIFI_CONNECT": 259,
+  "CMD_WIFI_COUNTRY": 264,
+  "CMD_WIFI_GET_SETTINGS": 260,
+  "CMD_WIFI_SCAN": 258,
+  "CMD_WIFI_SCAN_LCD": 519,
+  "CMD_WIFI_SETTINGS": 265,
+  "CMD_WL": 524,
+  "CMD_WORKOUT_ALWAYS_ON_GET": 2454,
+  "CMD_WORKOUT_ALWAYS_ON_SET": 2453,
+  "CMD_WORKOUT_FACE_MODE": 319,
+  "CMD_WORKOUT_GPS_STATUS": 323,
+  "CMD_WORKOUT_LIVE_DATA": 320,
+  "CMD_WORKOUT_SCREEN_LIST_GET": 315,
+  "CMD_WORKOUT_SCREEN_SET": 316,
+  "CMD_WORKOUT_SETTINGS_GET": 2477,
+  "CMD_WORKOUT_SET_STATE": 2430,
+  "CMD_WORKOUT_START": 317,
+  "CMD_WORKOUT_STATUS": 322,
+  "CMD_WORKOUT_STOP": 318,
+  "CMD_WPA02_BMC": 2496,
+  "CMD_WPA02_GENERIC": 2501,
+  "CMD_WPA02_HUMIDITY": 2500,
+  "CMD_WPM_FACTORY_GETPRESSURE": 1913,
+  "CMD_WPM_FACTORY_GETZERO": 1917,
+  "CMD_WPM_FACTORY_SETMOTOR": 1912,
+  "CMD_WPM_FACTORY_SETVALVE": 1911,
+  "CMD_WPM_KEEPALIVE": 1890,
+  "CMD_WPM_MODE": 1888,
+  "CMD_WPM_PARAMETER_GET": 330,
+  "CMD_WPM_PARAMETER_SET": 331,
+  "CMD_WPM_START": 1889,
+  "CMD_WPM_STOP": 1891,
+  "CMD_WPM_STS_BP_EVENT": 1894,
+  "CMD_WPM_STS_BP_PULSE": 1893,
+  "CMD_WPM_STS_BP_RESULT": 1892,
+  "CMD_WPM_STS_PRESSURE": 1923,
+  "CMD_WPP_CAPABILITIES": 2325,
+  "CMD_WSD_GET_PROGRAM_LIST": 2313,
+  "CMD_WSD_GET_PROGRAM_SETTINGS": 2310,
+  "CMD_WSD_GET_STATUS": 2311,
+  "CMD_WSD_LED_CONTROL_WSM": 2316,
+  "CMD_WSD_PAUSE_PROGRAM": 2321,
+  "CMD_WSD_SCAN_WSM": 2305,
+  "CMD_WSD_SETTINGS_CHANGED": 2346,
+  "CMD_WSD_SET_PROGRAM_SETTINGS": 2309,
+  "CMD_WSD_SET_WSM_USER": 2306,
+  "CMD_WSD_START_PREVIEW": 2312,
+  "CMD_WSD_START_PROGRAM": 2307,
+  "CMD_WSD_STOP_PREVIEW": 2315,
+  "CMD_WSD_STOP_PROGRAM": 2308,
+  "CMD_WSM_GENERAL_SETTINGS": 2059,
+  "CMD_WSM_LED_CONTROL": 2058,
+  "CMD_WSM_MODE": 2048,
+  "CMD_WSM_MOTOR": 2050,
+  "CMD_WSM_PRESSURE_MVT_GET": 2051,
+  "CMD_WSM_RAW_DATA_GET": 2057,
+  "CMD_WSM_USER_GET": 2055,
+  "CMD_WSM_USER_SET": 2054,
+  "CMD_WSM_VALVE": 2049,
+  "CMD_WSM_VASISTAS_GET": 2056,
+  "CMD_WSM_ZERO_GET": 2052,
+  "CMD_WUP_DEVICE_SET": 342,
+  "CMD_ZMETER": 525
+ },
+ "objects": {
+  "1025": {
+   "decodable": true,
+   "fields": [
+    [
+     "fwType",
+     "u8"
+    ],
+    [
+     "fwSize",
+     "u32"
+    ]
+   ],
+   "name": "UpdateFirmware"
+  },
+  "1040": {
+   "decodable": true,
+   "fields": [
+    [
+     "percent",
+     "u8"
+    ]
+   ],
+   "name": "NetupdateProgress"
+  },
+  "1041": {
+   "decodable": true,
+   "fields": [
+    [
+     "rc",
+     "u8"
+    ]
+   ],
+   "name": "NetupdateResult"
+  },
+  "1043": {
+   "decodable": true,
+   "fields": [
+    [
+     "mac",
+     "str"
+    ]
+   ],
+   "name": "Mac"
+  },
+  "1281": {
+   "decodable": true,
+   "fields": [
+    [
+     "utc",
+     "u32"
+    ],
+    [
+     "gmtOffset",
+     "i32"
+    ],
+    [
+     "dstChangeTime",
+     "u32"
+    ],
+    [
+     "nextGmtOffset",
+     "i32"
+    ]
+   ],
+   "name": "TimeSet"
+  },
+  "1282": {
+   "decodable": true,
+   "fields": [
+    [
+     "drift",
+     "i32"
+    ]
+   ],
+   "name": "TimeSetReply"
+  },
+  "1283": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u32"
+    ],
+    [
+     "weight",
+     "u32"
+    ],
+    [
+     "height",
+     "u32"
+    ],
+    [
+     "gender",
+     "u8"
+    ],
+    [
+     "birth",
+     "i32"
+    ],
+    [
+     "firstName",
+     "str"
+    ]
+   ],
+   "name": "TrackerUser"
+  },
+  "1284": {
+   "decodable": true,
+   "fields": [
+    [
+     "batteryPercent",
+     "u8"
+    ],
+    [
+     "batteryState",
+     "u8"
+    ],
+    [
+     "batteryMv",
+     "u32"
+    ],
+    [
+     "reserved",
+     "u32"
+    ]
+   ],
+   "name": "BatteryStatus"
+  },
+  "1285": {
+   "decodable": true,
+   "fields": [
+    [
+     "steps",
+     "u32"
+    ],
+    [
+     "distance",
+     "u32"
+    ],
+    [
+     "ascent",
+     "u32"
+    ],
+    [
+     "descent",
+     "u32"
+    ],
+    [
+     "calories",
+     "u32"
+    ]
+   ],
+   "name": "WamDisplayedInfo"
+  },
+  "1286": {
+   "decodable": true,
+   "fields": [
+    [
+     "utcStart",
+     "u32"
+    ],
+    [
+     "max",
+     "u16"
+    ]
+   ],
+   "name": "WamVasistasGet"
+  },
+  "1287": {
+   "decodable": true,
+   "fields": [
+    [
+     "steps",
+     "u32"
+    ],
+    [
+     "distance",
+     "u32"
+    ],
+    [
+     "ascent",
+     "u32"
+    ],
+    [
+     "descent",
+     "u32"
+    ],
+    [
+     "calories",
+     "u32"
+    ]
+   ],
+   "name": "WamDailyActivities"
+  },
+  "1288": {
+   "decodable": true,
+   "fields": [
+    [
+     "buf",
+     "str"
+    ]
+   ],
+   "name": "WamRawData"
+  },
+  "1289": {
+   "decodable": true,
+   "fields": [
+    [
+     "screenNumbers",
+     "u8[]"
+    ]
+   ],
+   "name": "WamScreensList"
+  },
+  "1290": {
+   "decodable": true,
+   "fields": [
+    [
+     "autoSleep",
+     "i32"
+    ]
+   ],
+   "name": "WamAutoSleep"
+  },
+  "1291": {
+   "decodable": true,
+   "fields": [
+    [
+     "hour",
+     "u8"
+    ],
+    [
+     "minute",
+     "u8"
+    ]
+   ],
+   "name": "AlarmSetSimple"
+  },
+  "1292": {
+   "decodable": true,
+   "fields": [
+    [
+     "hand",
+     "u8"
+    ],
+    [
+     "nbSteps",
+     "i16"
+    ]
+   ],
+   "name": "HandsMove"
+  },
+  "1293": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u8"
+    ],
+    [
+     "timestamp",
+     "u32"
+    ]
+   ],
+   "name": "DemoStart"
+  },
+  "1296": {
+   "decodable": true,
+   "fields": [
+    [
+     "utc",
+     "u32"
+    ],
+    [
+     "gmtOffset",
+     "i32"
+    ]
+   ],
+   "name": "SetTime"
+  },
+  "1297": {
+   "decodable": true,
+   "fields": [
+    [
+     "goalType",
+     "i32"
+    ],
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "TrackerGoal"
+  },
+  "1298": {
+   "decodable": true,
+   "fields": [
+    [
+     "hour",
+     "u8"
+    ],
+    [
+     "minute",
+     "u8"
+    ],
+    [
+     "wday",
+     "u8"
+    ],
+    [
+     "mday",
+     "u8"
+    ],
+    [
+     "month",
+     "u8"
+    ],
+    [
+     "year",
+     "u8"
+    ],
+    [
+     "span",
+     "u8"
+    ]
+   ],
+   "name": "Alarm"
+  },
+  "1299": {
+   "decodable": true,
+   "fields": [
+    [
+     "userSecret",
+     "str"
+    ]
+   ],
+   "name": "UserSecret"
+  },
+  "1300": {
+   "decodable": true,
+   "fields": [
+    [
+     "str",
+     "str"
+    ]
+   ],
+   "name": "Name"
+  },
+  "1301": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "VasistasType"
+  },
+  "1302": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u32"
+    ],
+    [
+     "userid",
+     "u32"
+    ],
+    [
+     "startTs",
+     "u32"
+    ],
+    [
+     "endTs",
+     "u32"
+    ],
+    [
+     "embeddedId",
+     "u8"
+    ],
+    [
+     "source",
+     "u8"
+    ]
+   ],
+   "name": "ScreenList"
+  },
+  "1537": {
+   "decodable": true,
+   "fields": [
+    [
+     "utc",
+     "u32"
+    ]
+   ],
+   "name": "WamVasistasHead"
+  },
+  "1538": {
+   "decodable": true,
+   "fields": [
+    [
+     "duration",
+     "u16"
+    ]
+   ],
+   "name": "WamVasistasDuration"
+  },
+  "1539": {
+   "decodable": true,
+   "fields": [
+    [
+     "steps",
+     "u16"
+    ],
+    [
+     "distance",
+     "u32"
+    ],
+    [
+     "ascent",
+     "u32"
+    ],
+    [
+     "descent",
+     "u32"
+    ]
+   ],
+   "name": "WamVasistasAwake"
+  },
+  "1540": {
+   "decodable": true,
+   "fields": [
+    [
+     "level",
+     "u16"
+    ]
+   ],
+   "name": "WamVasistasWalk"
+  },
+  "1541": {
+   "decodable": true,
+   "fields": [
+    [
+     "level",
+     "u16"
+    ]
+   ],
+   "name": "WamVasistasRun"
+  },
+  "1542": {
+   "decodable": true,
+   "fields": [
+    [
+     "level",
+     "u16"
+    ]
+   ],
+   "name": "WamVasistasSleepDbg"
+  },
+  "1543": {
+   "decodable": true,
+   "fields": [
+    [
+     "level",
+     "u16"
+    ]
+   ],
+   "name": "WamVasistasSleep"
+  },
+  "1544": {
+   "decodable": true,
+   "fields": [
+    [
+     "calories",
+     "u16"
+    ],
+    [
+     "met",
+     "u16"
+    ]
+   ],
+   "name": "WamVasistasMetCal"
+  },
+  "1545": {
+   "decodable": true,
+   "fields": [
+    [
+     "mvt",
+     "u32"
+    ],
+    [
+     "laps",
+     "u8"
+    ]
+   ],
+   "name": "VasistasSwimV1"
+  },
+  "1546": {
+   "decodable": true,
+   "fields": [
+    [
+     "calories",
+     "u16"
+    ],
+    [
+     "met",
+     "u16"
+    ]
+   ],
+   "name": "WamVasistasMetCalEarned"
+  },
+  "1547": {
+   "decodable": true,
+   "fields": [
+    [
+     "recoV1",
+     "u16"
+    ],
+    [
+     "recoV2",
+     "u16"
+    ]
+   ],
+   "name": "VasistasActiRecoV1V2"
+  },
+  "1548": {
+   "decodable": true,
+   "fields": [
+    [
+     "isRun",
+     "u8"
+    ]
+   ],
+   "name": "VasistasUncertainSwim"
+  },
+  "1549": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "VasistasSwimType"
+  },
+  "1888": {
+   "decodable": true,
+   "fields": [
+    [
+     "mode",
+     "u8"
+    ]
+   ],
+   "name": "WpmSetMode"
+  },
+  "1889": {
+   "decodable": true,
+   "fields": [
+    [
+     "start",
+     "u8"
+    ]
+   ],
+   "name": "WpmStart"
+  },
+  "1892": {
+   "decodable": true,
+   "fields": [
+    [
+     "err",
+     "u32"
+    ],
+    [
+     "sys",
+     "u32"
+    ],
+    [
+     "dia",
+     "u32"
+    ],
+    [
+     "pul",
+     "u32"
+    ],
+    [
+     "pmax",
+     "u16"
+    ],
+    [
+     "pmin",
+     "u16"
+    ]
+   ],
+   "name": "WpmResult"
+  },
+  "1893": {
+   "decodable": true,
+   "fields": [
+    [
+     "pressure",
+     "u32"
+    ],
+    [
+     "energy",
+     "u32"
+    ],
+    [
+     "qwave",
+     "u16"
+    ],
+    [
+     "time",
+     "u32"
+    ],
+    [
+     "amp",
+     "u16"
+    ]
+   ],
+   "name": "WpmBpPulse"
+  },
+  "1894": {
+   "decodable": true,
+   "fields": [
+    [
+     "event",
+     "u8"
+    ]
+   ],
+   "name": "WpmEvent"
+  },
+  "1911": {
+   "decodable": true,
+   "fields": [
+    [
+     "valveState",
+     "u16"
+    ]
+   ],
+   "name": "WpmSetValve"
+  },
+  "1912": {
+   "decodable": true,
+   "fields": [
+    [
+     "motorState",
+     "u16"
+    ]
+   ],
+   "name": "WpmSetMotor"
+  },
+  "1913": {
+   "decodable": true,
+   "fields": [
+    [
+     "pressure",
+     "u16"
+    ]
+   ],
+   "name": "WpmGetPressure"
+  },
+  "1917": {
+   "decodable": true,
+   "fields": [
+    [
+     "pressureAdc",
+     "u8"
+    ]
+   ],
+   "name": "WpmGetzero"
+  },
+  "1923": {
+   "decodable": true,
+   "fields": [
+    [
+     "time",
+     "u32"
+    ],
+    [
+     "pression",
+     "i16"
+    ]
+   ],
+   "name": "WpmPressure"
+  },
+  "2048": {
+   "decodable": true,
+   "fields": [
+    [
+     "mode",
+     "u8"
+    ]
+   ],
+   "name": "WsmMode"
+  },
+  "2049": {
+   "decodable": true,
+   "fields": [
+    [
+     "valveState",
+     "u16"
+    ]
+   ],
+   "name": "WsmValve"
+  },
+  "2050": {
+   "decodable": true,
+   "fields": [
+    [
+     "motorState",
+     "u16"
+    ]
+   ],
+   "name": "WsmMotor"
+  },
+  "2051": {
+   "decodable": true,
+   "fields": [
+    [
+     "pressure",
+     "u16"
+    ]
+   ],
+   "name": "WsmPressureMvtGet"
+  },
+  "2052": {
+   "decodable": true,
+   "fields": [
+    [
+     "pressureAdc",
+     "u8"
+    ]
+   ],
+   "name": "WsmZeroGet"
+  },
+  "2055": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u32"
+    ],
+    [
+     "weight",
+     "u32"
+    ],
+    [
+     "height",
+     "u32"
+    ],
+    [
+     "gender",
+     "u8"
+    ],
+    [
+     "birth",
+     "i32"
+    ],
+    [
+     "firstName",
+     "str"
+    ]
+   ],
+   "name": "WsmUser"
+  },
+  "2056": {
+   "decodable": true,
+   "fields": [
+    [
+     "utcStart",
+     "u32"
+    ],
+    [
+     "max",
+     "u16"
+    ]
+   ],
+   "name": "WsmVasistasGet"
+  },
+  "2057": {
+   "decodable": true,
+   "fields": [
+    [
+     "buf",
+     "str"
+    ]
+   ],
+   "name": "WsmRawDataGet"
+  },
+  "2058": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u32"
+    ],
+    [
+     "delay",
+     "u32"
+    ],
+    [
+     "timeout",
+     "u32"
+    ],
+    [
+     "red",
+     "u16"
+    ],
+    [
+     "green",
+     "u16"
+    ],
+    [
+     "blue",
+     "u16"
+    ],
+    [
+     "brightness",
+     "u8"
+    ]
+   ],
+   "name": "WsmLedControl"
+  },
+  "2059": {
+   "decodable": true,
+   "fields": [
+    [
+     "privateMode",
+     "u8"
+    ]
+   ],
+   "name": "WsmPrivateMode"
+  },
+  "2066": {
+   "decodable": true,
+   "fields": [
+    [
+     "utc",
+     "u32"
+    ],
+    [
+     "presence",
+     "u8"
+    ],
+    [
+     "sleepStage",
+     "u8"
+    ],
+    [
+     "hrMedian",
+     "u8"
+    ],
+    [
+     "hrVariability",
+     "u8"
+    ],
+    [
+     "rrMedian",
+     "u8"
+    ],
+    [
+     "rrAmplitudeMax",
+     "u16"
+    ],
+    [
+     "rrAmplitudeMin",
+     "u16"
+    ],
+    [
+     "rrFrequencyMax",
+     "u8"
+    ],
+    [
+     "rrFrequencyMin",
+     "u8"
+    ],
+    [
+     "value1",
+     "u16"
+    ],
+    [
+     "value2",
+     "u16"
+    ],
+    [
+     "value3",
+     "u16"
+    ],
+    [
+     "value4",
+     "u16"
+    ],
+    [
+     "value5",
+     "u16"
+    ],
+    [
+     "value6",
+     "u16"
+    ],
+    [
+     "value7",
+     "u16"
+    ],
+    [
+     "value8",
+     "u16"
+    ],
+    [
+     "value9",
+     "u16"
+    ],
+    [
+     "value10",
+     "u16"
+    ],
+    [
+     "value11",
+     "u16"
+    ]
+   ],
+   "name": "WsmVasistasGeneral"
+  },
+  "2067": {
+   "decodable": true,
+   "fields": [
+    [
+     "utc",
+     "u32"
+    ],
+    [
+     "presence",
+     "u8"
+    ],
+    [
+     "sleepStage",
+     "u8"
+    ],
+    [
+     "hrMedian",
+     "u16"
+    ],
+    [
+     "rrMedian",
+     "u16"
+    ],
+    [
+     "value1",
+     "u32"
+    ],
+    [
+     "value2",
+     "u32"
+    ],
+    [
+     "value3",
+     "u32"
+    ],
+    [
+     "value4",
+     "u32"
+    ],
+    [
+     "value5",
+     "u32"
+    ],
+    [
+     "value6",
+     "u32"
+    ],
+    [
+     "value7",
+     "u32"
+    ],
+    [
+     "value8",
+     "u32"
+    ],
+    [
+     "value9",
+     "u32"
+    ],
+    [
+     "value10",
+     "u32"
+    ],
+    [
+     "value11",
+     "u16"
+    ],
+    [
+     "value12",
+     "u16"
+    ],
+    [
+     "value13",
+     "u16"
+    ],
+    [
+     "value14",
+     "u16"
+    ],
+    [
+     "value15",
+     "u16"
+    ],
+    [
+     "value16",
+     "u16"
+    ]
+   ],
+   "name": "WsmVasistasGeneralV2"
+  },
+  "2305": {
+   "decodable": true,
+   "fields": [
+    [
+     "vid",
+     "u16"
+    ],
+    [
+     "pid",
+     "u16"
+    ],
+    [
+     "name",
+     "str"
+    ],
+    [
+     "mac",
+     "str"
+    ],
+    [
+     "secret",
+     "str"
+    ],
+    [
+     "hardVersion",
+     "u32"
+    ],
+    [
+     "mfgId",
+     "str"
+    ],
+    [
+     "blVersion",
+     "u32"
+    ],
+    [
+     "softVersion",
+     "u32"
+    ],
+    [
+     "rescueVersion",
+     "u32"
+    ],
+    [
+     "userid",
+     "u32"
+    ]
+   ],
+   "name": "WsdScanWsmResult"
+  },
+  "2306": {
+   "decodable": true,
+   "fields": [
+    [
+     "count",
+     "u8"
+    ]
+   ],
+   "name": "WsdScanWsmFinish"
+  },
+  "2307": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u32"
+    ],
+    [
+     "weight",
+     "u32"
+    ],
+    [
+     "height",
+     "u32"
+    ],
+    [
+     "gender",
+     "u8"
+    ],
+    [
+     "birth",
+     "i32"
+    ],
+    [
+     "firstName",
+     "str"
+    ],
+    [
+     "mac",
+     "str"
+    ]
+   ],
+   "name": "WsdWsmUser"
+  },
+  "2308": {
+   "decodable": true,
+   "fields": [
+    [
+     "hour",
+     "u8"
+    ],
+    [
+     "minute",
+     "u8"
+    ],
+    [
+     "day",
+     "u8"
+    ],
+    [
+     "volume",
+     "u8"
+    ],
+    [
+     "brightness",
+     "u8"
+    ],
+    [
+     "program",
+     "u8"
+    ],
+    [
+     "state",
+     "u8"
+    ],
+    [
+     "span",
+     "u8"
+    ]
+   ],
+   "name": "WsdAlarm"
+  },
+  "2309": {
+   "decodable": true,
+   "fields": [
+    [
+     "rc",
+     "u8"
+    ]
+   ],
+   "name": "WsdSetWsmUserResult"
+  },
+  "2310": {
+   "decodable": true,
+   "fields": [
+    [
+     "volume",
+     "u8"
+    ],
+    [
+     "brightness",
+     "u8"
+    ],
+    [
+     "type",
+     "u8"
+    ],
+    [
+     "id",
+     "u8"
+    ]
+   ],
+   "name": "WsdProgramSettings"
+  },
+  "2311": {
+   "decodable": true,
+   "fields": [
+    [
+     "status",
+     "u8"
+    ]
+   ],
+   "name": "WsdStatus"
+  },
+  "2312": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u8"
+    ],
+    [
+     "id",
+     "u8"
+    ]
+   ],
+   "name": "WsdProgramId"
+  },
+  "2313": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u8"
+    ],
+    [
+     "id",
+     "u8"
+    ],
+    [
+     "selected",
+     "u8"
+    ],
+    [
+     "available",
+     "u8"
+    ],
+    [
+     "progress",
+     "u8"
+    ]
+   ],
+   "name": "WsdProgramInfo"
+  },
+  "2314": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u8"
+    ]
+   ],
+   "name": "SetClockMode"
+  },
+  "2315": {
+   "decodable": true,
+   "fields": [
+    [
+     "red",
+     "u16"
+    ],
+    [
+     "green",
+     "u16"
+    ],
+    [
+     "blue",
+     "u16"
+    ],
+    [
+     "white",
+     "u16"
+    ]
+   ],
+   "name": "Color"
+  },
+  "2316": {
+   "decodable": true,
+   "fields": [
+    [
+     "state",
+     "u8"
+    ]
+   ],
+   "name": "LampState"
+  },
+  "2317": {
+   "decodable": true,
+   "fields": [
+    [
+     "state",
+     "u8"
+    ],
+    [
+     "level",
+     "u8"
+    ]
+   ],
+   "name": "ClockDisplaySetting"
+  },
+  "2318": {
+   "decodable": true,
+   "fields": [
+    [
+     "mode",
+     "u8"
+    ],
+    [
+     "request",
+     "u8"
+    ]
+   ],
+   "name": "BleLinkStatus"
+  },
+  "2319": {
+   "decodable": true,
+   "fields": [
+    [
+     "substatus",
+     "u8"
+    ]
+   ],
+   "name": "WsdSubstatus"
+  },
+  "2320": {
+   "decodable": true,
+   "fields": [
+    [
+     "enable",
+     "u8"
+    ]
+   ],
+   "name": "WppEvtSupport"
+  },
+  "2321": {
+   "decodable": true,
+   "fields": [
+    [
+     "size",
+     "u8"
+    ]
+   ],
+   "name": "SwimPoolSize"
+  },
+  "2322": {
+   "decodable": true,
+   "fields": [
+    [
+     "hue",
+     "u16"
+    ],
+    [
+     "saturation",
+     "u8"
+    ],
+    [
+     "luminosity",
+     "u8"
+    ]
+   ],
+   "name": "ColorHsl"
+  },
+  "2323": {
+   "decodable": true,
+   "fields": [
+    [
+     "hue",
+     "u16"
+    ],
+    [
+     "saturation",
+     "u8"
+    ],
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "ColorHsv"
+  },
+  "2324": {
+   "decodable": true,
+   "fields": [
+    [
+     "red",
+     "u16"
+    ],
+    [
+     "green",
+     "u16"
+    ],
+    [
+     "blue",
+     "u16"
+    ]
+   ],
+   "name": "ColorRgb"
+  },
+  "2325": {
+   "decodable": true,
+   "fields": [
+    [
+     "mode",
+     "u8"
+    ]
+   ],
+   "name": "ResponsiveLightMode"
+  },
+  "2326": {
+   "decodable": true,
+   "fields": [
+    [
+     "setting",
+     "u8"
+    ],
+    [
+     "data",
+     "str"
+    ]
+   ],
+   "name": "ProgramSetting"
+  },
+  "2327": {
+   "decodable": true,
+   "fields": [
+    [
+     "program",
+     "u8"
+    ],
+    [
+     "subProgram",
+     "u32"
+    ]
+   ],
+   "name": "ProgramType"
+  },
+  "2328": {
+   "decodable": true,
+   "fields": [
+    [
+     "rc",
+     "u32"
+    ]
+   ],
+   "name": "ReturnCode"
+  },
+  "2329": {
+   "decodable": true,
+   "fields": [
+    [
+     "state",
+     "u8"
+    ]
+   ],
+   "name": "AlarmEnabled"
+  },
+  "2330": {
+   "decodable": true,
+   "fields": [
+    [
+     "state",
+     "u8"
+    ]
+   ],
+   "name": "TappingStatus"
+  },
+  "2331": {
+   "decodable": true,
+   "fields": [
+    [
+     "state",
+     "u8"
+    ]
+   ],
+   "name": "SwimStatus"
+  },
+  "2332": {
+   "decodable": true,
+   "fields": [
+    [
+     "param0",
+     "u32"
+    ],
+    [
+     "param1",
+     "u32"
+    ]
+   ],
+   "name": "CalibrationSession"
+  },
+  "2333": {
+   "decodable": true,
+   "fields": [
+    [
+     "subprogram",
+     "u32"
+    ]
+   ],
+   "name": "WsdSubprogram"
+  },
+  "2338": {
+   "decodable": true,
+   "fields": [
+    [
+     "userid",
+     "u32"
+    ]
+   ],
+   "name": "SendEnvMeas"
+  },
+  "2340": {
+   "decodable": true,
+   "fields": [
+    [
+     "gui",
+     "u8"
+    ]
+   ],
+   "name": "DispPrefs0"
+  },
+  "2341": {
+   "decodable": true,
+   "fields": [
+    [
+     "behavior",
+     "u8"
+    ]
+   ],
+   "name": "DispBehavior0"
+  },
+  "2342": {
+   "decodable": true,
+   "fields": [
+    [
+     "stop",
+     "u8"
+    ]
+   ],
+   "name": "HrAs7000Stop"
+  },
+  "2343": {
+   "decodable": true,
+   "fields": [
+    [
+     "tid",
+     "u8"
+    ],
+    [
+     "heartrate",
+     "u8"
+    ],
+    [
+     "quality",
+     "u8"
+    ],
+    [
+     "ledCurrent",
+     "u16"
+    ],
+    [
+     "ntcRaw",
+     "u16"
+    ],
+    [
+     "gsr",
+     "u16"
+    ],
+    [
+     "nrfTmp",
+     "u16"
+    ],
+    [
+     "adxlTmp",
+     "i16"
+    ],
+    [
+     "tiaAvg",
+     "u16"
+    ],
+    [
+     "ofeAvg",
+     "u16"
+    ]
+   ],
+   "name": "HrAs7000"
+  },
+  "2344": {
+   "decodable": true,
+   "fields": [
+    [
+     "osVersion",
+     "u16"
+    ]
+   ],
+   "name": "AppProbeOsVersion"
+  },
+  "2345": {
+   "decodable": true,
+   "fields": [
+    [
+     "heartrate",
+     "u8"
+    ],
+    [
+     "quality",
+     "u8"
+    ],
+    [
+     "temperature",
+     "u16"
+    ]
+   ],
+   "name": "VasistasHeartrate"
+  },
+  "2346": {
+   "decodable": true,
+   "fields": [
+    [
+     "status",
+     "u8"
+    ]
+   ],
+   "name": "AncsStatus"
+  },
+  "2347": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u8"
+    ],
+    [
+     "status",
+     "u8"
+    ]
+   ],
+   "name": "AncsConfig"
+  },
+  "2348": {
+   "decodable": true,
+   "fields": [
+    [
+     "status",
+     "u8"
+    ]
+   ],
+   "name": "VasistasActivityStatus"
+  },
+  "2349": {
+   "decodable": true,
+   "fields": [
+    [
+     "pointIdx",
+     "u8"
+    ],
+    [
+     "tempMili",
+     "i32"
+    ]
+   ],
+   "name": "TempCalSet"
+  },
+  "2350": {
+   "decodable": true,
+   "fields": [
+    [
+     "pointIdx",
+     "u8"
+    ],
+    [
+     "tempMili",
+     "i32"
+    ],
+    [
+     "rawValue",
+     "i32"
+    ]
+   ],
+   "name": "TempCalReply"
+  },
+  "2351": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u8"
+    ]
+   ],
+   "name": "CalibrationType"
+  },
+  "2352": {
+   "decodable": true,
+   "fields": [
+    [
+     "pointIdx",
+     "u8"
+    ],
+    [
+     "reference",
+     "i32"
+    ],
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "CalibrationPoint"
+  },
+  "2353": {
+   "decodable": true,
+   "fields": [
+    [
+     "heartrate",
+     "u8"
+    ],
+    [
+     "quality",
+     "u8"
+    ]
+   ],
+   "name": "VasistasWristHr"
+  },
+  "2354": {
+   "decodable": true,
+   "fields": [
+    [
+     "temperature",
+     "u16"
+    ]
+   ],
+   "name": "VasistasWristTemp"
+  },
+  "2355": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u8"
+    ]
+   ],
+   "name": "HomeScreen"
+  },
+  "2356": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u32"
+    ],
+    [
+     "type",
+     "i32"
+    ]
+   ],
+   "name": "LightSensorReply"
+  },
+  "2357": {
+   "decodable": true,
+   "fields": [
+    [
+     "identifier",
+     "u32"
+    ]
+   ],
+   "name": "CustomizationIdGet"
+  },
+  "2358": {
+   "decodable": true,
+   "fields": [
+    [
+     "identifier",
+     "u32"
+    ]
+   ],
+   "name": "CustomizationIdSet"
+  },
+  "2359": {
+   "decodable": true,
+   "fields": [
+    [
+     "mode",
+     "u8"
+    ],
+    [
+     "level",
+     "u8"
+    ]
+   ],
+   "name": "LuminosityLevel"
+  },
+  "2360": {
+   "decodable": true,
+   "fields": [
+    [
+     "status",
+     "u8"
+    ]
+   ],
+   "name": "AnsStatus"
+  },
+  "2361": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u8"
+    ],
+    [
+     "status",
+     "u8"
+    ]
+   ],
+   "name": "AnsConfig"
+  },
+  "2368": {
+   "decodable": true,
+   "fields": [
+    [
+     "action",
+     "u8"
+    ]
+   ],
+   "name": "UserAction"
+  },
+  "2369": {
+   "decodable": true,
+   "fields": [
+    [
+     "hr",
+     "u8"
+    ]
+   ],
+   "name": "LiveHr"
+  },
+  "2370": {
+   "decodable": true,
+   "fields": [
+    [
+     "steps",
+     "u32"
+    ]
+   ],
+   "name": "UnknownSteps"
+  },
+  "2371": {
+   "decodable": true,
+   "fields": [
+    [
+     "rtcCounterMsb",
+     "u32"
+    ],
+    [
+     "rtcCounterLsb",
+     "u32"
+    ],
+    [
+     "rtcMsMsb",
+     "u32"
+    ],
+    [
+     "rtcMsLsb",
+     "u32"
+    ],
+    [
+     "rtcSeconds",
+     "u32"
+    ],
+    [
+     "utc",
+     "u32"
+    ]
+   ],
+   "name": "TimeCounters"
+  },
+  "2372": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "u32"
+    ],
+    [
+     "arg1",
+     "u32"
+    ],
+    [
+     "arg2",
+     "u32"
+    ],
+    [
+     "arg3",
+     "u32"
+    ]
+   ],
+   "name": "SpiFlashCmd"
+  },
+  "2373": {
+   "decodable": true,
+   "fields": [
+    [
+     "chunk",
+     "u8[]"
+    ]
+   ],
+   "name": "SpiFlashChunk"
+  },
+  "2374": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u8"
+    ],
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "VibratorPattern"
+  },
+  "2375": {
+   "decodable": true,
+   "fields": [
+    [
+     "status",
+     "u8"
+    ]
+   ],
+   "name": "HrAs7000Status"
+  },
+  "2376": {
+   "decodable": true,
+   "fields": [
+    [
+     "fromUtc",
+     "i32"
+    ]
+   ],
+   "name": "SleepActivityGet"
+  },
+  "2377": {
+   "decodable": true,
+   "fields": [
+    [
+     "startdate",
+     "i32"
+    ],
+    [
+     "enddate",
+     "i32"
+    ],
+    [
+     "awake",
+     "i32"
+    ],
+    [
+     "sleepLight",
+     "i32"
+    ],
+    [
+     "sleepDeep",
+     "i32"
+    ],
+    [
+     "sleepRem",
+     "i32"
+    ],
+    [
+     "wakeupcount",
+     "i32"
+    ],
+    [
+     "durationtosleep",
+     "i32"
+    ],
+    [
+     "completed",
+     "i32"
+    ]
+   ],
+   "name": "SleepActivity"
+  },
+  "2378": {
+   "decodable": true,
+   "fields": [
+    [
+     "time",
+     "i32"
+    ],
+    [
+     "userid",
+     "u32"
+    ],
+    [
+     "type",
+     "u8"
+    ],
+    [
+     "data",
+     "u32"
+    ]
+   ],
+   "name": "EventV1Deprecated"
+  },
+  "2379": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u8"
+    ]
+   ],
+   "name": "SignalType"
+  },
+  "2380": {
+   "decodable": true,
+   "fields": [
+    [
+     "signaltype",
+     "u8"
+    ],
+    [
+     "version",
+     "u8"
+    ],
+    [
+     "userid",
+     "u32"
+    ],
+    [
+     "signaltime",
+     "i32"
+    ]
+   ],
+   "name": "SignalHeader"
+  },
+  "2381": {
+   "decodable": true,
+   "fields": [
+    [
+     "buf",
+     "bytes"
+    ]
+   ],
+   "name": "CborData"
+  },
+  "2382": {
+   "decodable": true,
+   "fields": [
+    [
+     "authCode",
+     "str"
+    ],
+    [
+     "clientId",
+     "str"
+    ],
+    [
+     "redirectUri",
+     "str"
+    ]
+   ],
+   "name": "AmazonAuth"
+  },
+  "2383": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "u8"
+    ],
+    [
+     "timestamp",
+     "u32"
+    ],
+    [
+     "reserved1",
+     "u32"
+    ],
+    [
+     "reserved2",
+     "u32"
+    ]
+   ],
+   "name": "No2Cal"
+  },
+  "2384": {
+   "decodable": true,
+   "fields": [
+    [
+     "productId",
+     "str"
+    ],
+    [
+     "serialNumber",
+     "str"
+    ],
+    [
+     "codeChallenge",
+     "str"
+    ]
+   ],
+   "name": "AmazonCodeChallenge"
+  },
+  "2385": {
+   "decodable": true,
+   "fields": [
+    [
+     "timestamp",
+     "i32"
+    ],
+    [
+     "no2Level",
+     "i32"
+    ],
+    [
+     "rhtT",
+     "i32"
+    ],
+    [
+     "rhtRh",
+     "i32"
+    ]
+   ],
+   "name": "No2CalMeasure"
+  },
+  "2386": {
+   "decodable": true,
+   "fields": [
+    [
+     "buf",
+     "bytes"
+    ]
+   ],
+   "name": "SignalData"
+  },
+  "2387": {
+   "decodable": true,
+   "fields": [
+    [
+     "hour",
+     "i32"
+    ],
+    [
+     "minute",
+     "i32"
+    ],
+    [
+     "tracker",
+     "i32"
+    ]
+   ],
+   "name": "LapNb"
+  },
+  "2388": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u32"
+    ]
+   ],
+   "name": "BatteryStateOpt"
+  },
+  "2389": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "ScreenState"
+  },
+  "2390": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "Steps"
+  },
+  "2391": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "Calories"
+  },
+  "2392": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "Distance"
+  },
+  "2393": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u32"
+    ]
+   ],
+   "name": "AcqFreq"
+  },
+  "2394": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "InfoType"
+  },
+  "2395": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "Duration"
+  },
+  "2396": {
+   "decodable": true,
+   "fields": [
+    [
+     "unicode",
+     "u32"
+    ]
+   ],
+   "name": "GlyphId"
+  },
+  "2397": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u8"
+    ],
+    [
+     "width",
+     "u8"
+    ],
+    [
+     "height",
+     "u8"
+    ]
+   ],
+   "name": "ImageMetadata"
+  },
+  "2398": {
+   "decodable": true,
+   "fields": [
+    [
+     "data",
+     "bytes"
+    ]
+   ],
+   "name": "ImageData"
+  },
+  "2400": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "u32"
+    ]
+   ],
+   "name": "RawDataStreamControl"
+  },
+  "2401": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "Version"
+  },
+  "2402": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u32"
+    ]
+   ],
+   "name": "RawDataReadMode"
+  },
+  "2403": {
+   "decodable": true,
+   "fields": [
+    [
+     "name",
+     "str"
+    ],
+    [
+     "category",
+     "u8"
+    ]
+   ],
+   "name": "NotificationAppInfo"
+  },
+  "2404": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "str"
+    ]
+   ],
+   "name": "NotificationAppId"
+  },
+  "2405": {
+   "decodable": true,
+   "fields": [
+    [
+     "mode",
+     "u8"
+    ],
+    [
+     "display",
+     "u8"
+    ],
+    [
+     "fieldsOrder",
+     "bytes"
+    ]
+   ],
+   "name": "NotificationAppDisplayInfo"
+  },
+  "2406": {
+   "decodable": true,
+   "fields": [
+    [
+     "version",
+     "u8"
+    ]
+   ],
+   "name": "NotificationAppHashIdVersion"
+  },
+  "2407": {
+   "decodable": true,
+   "fields": [
+    [
+     "hashId",
+     "u32"
+    ]
+   ],
+   "name": "NotificationAppHashIdCrc32"
+  },
+  "2408": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u8"
+    ]
+   ],
+   "name": "CacheType"
+  },
+  "2409": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i16"
+    ]
+   ],
+   "name": "ActivitySubcategory"
+  },
+  "2410": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "Timestamp"
+  },
+  "2411": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "Pace"
+  },
+  "2412": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i8"
+    ]
+   ],
+   "name": "FaceMode"
+  },
+  "2413": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "Speed"
+  },
+  "2414": {
+   "decodable": true,
+   "fields": [
+    [
+     "version",
+     "u32"
+    ],
+    [
+     "size",
+     "u32"
+    ],
+    [
+     "crc",
+     "u32"
+    ],
+    [
+     "sha1",
+     "u8[]"
+    ]
+   ],
+   "name": "FwInfo"
+  },
+  "2415": {
+   "decodable": true,
+   "fields": [
+    [
+     "version",
+     "u32"
+    ],
+    [
+     "offset",
+     "u32"
+    ],
+    [
+     "size",
+     "u32"
+    ],
+    [
+     "percent",
+     "u8"
+    ],
+    [
+     "packetMaxSize",
+     "u8"
+    ]
+   ],
+   "name": "FwChunkRequest"
+  },
+  "2416": {
+   "decodable": true,
+   "fields": [
+    [
+     "offset",
+     "u32"
+    ],
+    [
+     "packet",
+     "bytes"
+    ]
+   ],
+   "name": "FwChunk"
+  },
+  "2417": {
+   "decodable": true,
+   "fields": [
+    [
+     "offset",
+     "u32"
+    ],
+    [
+     "size",
+     "u32"
+    ],
+    [
+     "crc",
+     "u32"
+    ]
+   ],
+   "name": "FwChunkCrc"
+  },
+  "2418": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "StartTime"
+  },
+  "2419": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "EndTime"
+  },
+  "2420": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i8"
+    ]
+   ],
+   "name": "Status"
+  },
+  "2421": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "TestScreen"
+  },
+  "2422": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "ChallengeRequest"
+  },
+  "2423": {
+   "decodable": true,
+   "fields": [
+    [
+     "challenge",
+     "bytes"
+    ]
+   ],
+   "name": "BleShellChallenge"
+  },
+  "2424": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u32"
+    ]
+   ],
+   "name": "DebugDumpAnchor"
+  },
+  "2425": {
+   "decodable": true,
+   "fields": [
+    [
+     "mode",
+     "u32"
+    ]
+   ],
+   "name": "FactoryMode"
+  },
+  "2426": {
+   "decodable": true,
+   "fields": [
+    [
+     "status",
+     "u8"
+    ]
+   ],
+   "name": "GlanceStatus"
+  },
+  "2427": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i16"
+    ]
+   ],
+   "name": "MeasureCategory"
+  },
+  "2428": {
+   "decodable": true,
+   "fields": [
+    [
+     "timeWindow",
+     "i32"
+    ]
+   ],
+   "name": "MeasureLiveMeta"
+  },
+  "2429": {
+   "decodable": true,
+   "fields": [
+    [
+     "samples",
+     "bytes"
+    ]
+   ],
+   "name": "MeasureLiveEcg"
+  },
+  "2430": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "MeasureStopReason"
+  },
+  "2431": {
+   "decodable": true,
+   "fields": [
+    [
+     "pressure",
+     "i32"
+    ],
+    [
+     "temperature",
+     "i32"
+    ],
+    [
+     "calibCoefs",
+     "u32[]"
+    ]
+   ],
+   "name": "PressureTemperature"
+  },
+  "2432": {
+   "decodable": true,
+   "fields": [
+    [
+     "val",
+     "i32"
+    ]
+   ],
+   "name": "AltimeterCompensation"
+  },
+  "2433": {
+   "decodable": true,
+   "fields": [
+    [
+     "val",
+     "u8"
+    ]
+   ],
+   "name": "Percentile"
+  },
+  "2434": {
+   "decodable": true,
+   "fields": [
+    [
+     "nbSamples",
+     "u16"
+    ],
+    [
+     "values",
+     "u16[]"
+    ]
+   ],
+   "name": "BatteryStatusSamples"
+  },
+  "2435": {
+   "decodable": true,
+   "fields": [
+    [
+     "step",
+     "i32"
+    ],
+    [
+     "stepParam",
+     "i32"
+    ]
+   ],
+   "name": "MeasureProcessStep"
+  },
+  "2436": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i8"
+    ]
+   ],
+   "name": "ActivityLap"
+  },
+  "2437": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "i8"
+    ],
+    [
+     "value",
+     "str"
+    ]
+   ],
+   "name": "Udi"
+  },
+  "2438": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i8"
+    ]
+   ],
+   "name": "ActivityPause"
+  },
+  "2439": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i8"
+    ],
+    [
+     "startTime",
+     "i32"
+    ],
+    [
+     "sum",
+     "i32"
+    ]
+   ],
+   "name": "PauseState"
+  },
+  "2440": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i8"
+    ],
+    [
+     "time",
+     "i32"
+    ],
+    [
+     "diff",
+     "i32"
+    ]
+   ],
+   "name": "WorkoutLapState"
+  },
+  "2441": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "WorkoutTotalDiff"
+  },
+  "2442": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "RebootReason"
+  },
+  "2443": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "RebootOptional"
+  },
+  "2444": {
+   "decodable": true,
+   "fields": [
+    [
+     "acRed",
+     "u32"
+    ],
+    [
+     "acRedPa",
+     "u32"
+    ],
+    [
+     "dcRed",
+     "u32"
+    ],
+    [
+     "dcRedPa",
+     "u32"
+    ],
+    [
+     "acIr",
+     "u32"
+    ],
+    [
+     "acIrPa",
+     "u32"
+    ],
+    [
+     "dcIr",
+     "u32"
+    ],
+    [
+     "dcIrPa",
+     "u32"
+    ],
+    [
+     "acGreen",
+     "u32"
+    ],
+    [
+     "acGreenPa",
+     "u32"
+    ],
+    [
+     "dcGreen",
+     "u32"
+    ],
+    [
+     "dcGreenPa",
+     "u32"
+    ],
+    [
+     "r",
+     "u32"
+    ],
+    [
+     "ledValueRed",
+     "u8"
+    ],
+    [
+     "ledRangeRed",
+     "u8"
+    ],
+    [
+     "adcRangeRed",
+     "u8"
+    ],
+    [
+     "ledValueIr",
+     "u8"
+    ],
+    [
+     "ledRangeIr",
+     "u8"
+    ],
+    [
+     "adcRangeIr",
+     "u8"
+    ],
+    [
+     "ledValueGreen",
+     "u8"
+    ],
+    [
+     "ledRangeGreen",
+     "u8"
+    ],
+    [
+     "adcRangeGreen",
+     "u8"
+    ]
+   ],
+   "name": "Max8614xFactoryStats"
+  },
+  "2445": {
+   "decodable": true,
+   "fields": [
+    [
+     "x",
+     "i16"
+    ],
+    [
+     "y",
+     "i16"
+    ]
+   ],
+   "name": "DigitalCrownMotionDelta"
+  },
+  "2446": {
+   "decodable": true,
+   "fields": [
+    [
+     "x",
+     "u8"
+    ],
+    [
+     "y",
+     "u8"
+    ]
+   ],
+   "name": "DigitalCrownResolutionParams"
+  },
+  "2447": {
+   "decodable": true,
+   "fields": [
+    [
+     "mode",
+     "u8"
+    ],
+    [
+     "led1",
+     "u8"
+    ],
+    [
+     "led2",
+     "u8"
+    ],
+    [
+     "led3",
+     "u8"
+    ]
+   ],
+   "name": "Max8614xFactoryStatsParams"
+  },
+  "2448": {
+   "decodable": true,
+   "fields": [
+    [
+     "maxRecvSize",
+     "u16"
+    ]
+   ],
+   "name": "MtuWpp"
+  },
+  "2449": {
+   "decodable": true,
+   "fields": [
+    [
+     "mtu",
+     "u16"
+    ]
+   ],
+   "name": "MtuTls"
+  },
+  "2450": {
+   "decodable": true,
+   "fields": [
+    [
+     "mtu",
+     "u16"
+    ]
+   ],
+   "name": "MtuAttBle"
+  },
+  "2451": {
+   "decodable": true,
+   "fields": [
+    [
+     "position",
+     "u8"
+    ]
+   ],
+   "name": "StoredMeasureDataExtendPos"
+  },
+  "2452": {
+   "decodable": true,
+   "fields": [
+    [
+     "heartrate",
+     "u8"
+    ]
+   ],
+   "name": "Heartrate"
+  },
+  "2453": {
+   "decodable": true,
+   "fields": [
+    [
+     "spo2",
+     "u16"
+    ],
+    [
+     "quality",
+     "u16"
+    ],
+    [
+     "error",
+     "u16"
+    ]
+   ],
+   "name": "VasistasSpo2"
+  },
+  "2455": {
+   "decodable": true,
+   "fields": [
+    [
+     "val",
+     "bytes"
+    ]
+   ],
+   "name": "Key"
+  },
+  "2456": {
+   "decodable": true,
+   "fields": [
+    [
+     "epoch",
+     "u32"
+    ],
+    [
+     "ebid",
+     "u64"
+    ],
+    [
+     "ecc",
+     "u8"
+    ]
+   ],
+   "name": "CovidEbidEcc"
+  },
+  "2457": {
+   "decodable": true,
+   "fields": [
+    [
+     "lastExposureTimeframe",
+     "u32"
+    ],
+    [
+     "atRisk",
+     "i8"
+    ]
+   ],
+   "name": "CovidStatusAtRisk"
+  },
+  "2458": {
+   "decodable": true,
+   "fields": [
+    [
+     "ebid",
+     "u64"
+    ],
+    [
+     "timeCollectedOnDevice",
+     "u32"
+    ],
+    [
+     "timeFromHelloMessage",
+     "u32"
+    ],
+    [
+     "hmac",
+     "bytes"
+    ],
+    [
+     "rssi",
+     "i8"
+    ],
+    [
+     "ecc",
+     "u8"
+    ]
+   ],
+   "name": "CovidHelloReport"
+  },
+  "2459": {
+   "decodable": true,
+   "fields": [
+    [
+     "val",
+     "bytes"
+    ]
+   ],
+   "name": "Hmac"
+  },
+  "2460": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u16"
+    ],
+    [
+     "startTime",
+     "u32"
+    ],
+    [
+     "endTime",
+     "u32"
+    ]
+   ],
+   "name": "FeatureTagsDeprecated"
+  },
+  "2461": {
+   "decodable": true,
+   "fields": [
+    [
+     "enabledFlags",
+     "u16"
+    ],
+    [
+     "supportedFlags",
+     "u16"
+    ]
+   ],
+   "name": "VasistasFlags"
+  },
+  "2463": {
+   "decodable": true,
+   "fields": [
+    [
+     "appLiveScreenDisplayed",
+     "u8"
+    ]
+   ],
+   "name": "MeasureLiveAppStatus"
+  },
+  "2464": {
+   "decodable": true,
+   "fields": [
+    [
+     "ahi",
+     "i16"
+    ],
+    [
+     "bdProba",
+     "i16"
+    ]
+   ],
+   "name": "VasistasAhi"
+  },
+  "2465": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "ShortcutAction"
+  },
+  "2467": {
+   "decodable": true,
+   "fields": [
+    [
+     "wsErrorCode",
+     "u32"
+    ],
+    [
+     "httpsSubdomain",
+     "str"
+    ],
+    [
+     "wppsSubdomain",
+     "str"
+    ],
+    [
+     "domain",
+     "str"
+    ]
+   ],
+   "name": "BootstrapRedirect"
+  },
+  "2468": {
+   "decodable": true,
+   "fields": [
+    [
+     "data",
+     "bytes"
+    ]
+   ],
+   "name": "CertDer"
+  },
+  "2469": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u16"
+    ],
+    [
+     "enabled",
+     "u8"
+    ],
+    [
+     "exponent",
+     "i8"
+    ],
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "Threshold"
+  },
+  "2470": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u16"
+    ]
+   ],
+   "name": "Shortid"
+  },
+  "2471": {
+   "decodable": true,
+   "fields": [
+    [
+     "status",
+     "u8"
+    ]
+   ],
+   "name": "NotificationsDisplayState"
+  },
+  "2472": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u32"
+    ],
+    [
+     "status",
+     "u8"
+    ]
+   ],
+   "name": "LocalNotification"
+  },
+  "2473": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u32"
+    ],
+    [
+     "epoch",
+     "u32"
+    ],
+    [
+     "userid",
+     "u32"
+    ]
+   ],
+   "name": "EventV2"
+  },
+  "2474": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "Boolean"
+  },
+  "2475": {
+   "decodable": true,
+   "fields": [
+    [
+     "qt",
+     "u16"
+    ],
+    [
+     "qtc",
+     "u16"
+    ],
+    [
+     "pq",
+     "u16"
+    ],
+    [
+     "qrs",
+     "u16"
+    ]
+   ],
+   "name": "EcgWaveItvl"
+  },
+  "2476": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u8"
+    ],
+    [
+     "value",
+     "u32"
+    ]
+   ],
+   "name": "BreatheParam"
+  },
+  "2477": {
+   "decodable": true,
+   "fields": [
+    [
+     "fromHour",
+     "u8"
+    ],
+    [
+     "fromMinute",
+     "u8"
+    ],
+    [
+     "toHour",
+     "u8"
+    ],
+    [
+     "toMinute",
+     "u8"
+    ],
+    [
+     "wday",
+     "u8"
+    ]
+   ],
+   "name": "InactivityCfg"
+  },
+  "2478": {
+   "decodable": true,
+   "fields": [
+    [
+     "state",
+     "u32"
+    ]
+   ],
+   "name": "ConsumableStatus"
+  },
+  "2479": {
+   "decodable": true,
+   "fields": [
+    [
+     "stripType",
+     "u16"
+    ],
+    [
+     "count",
+     "u16"
+    ]
+   ],
+   "name": "StripCount"
+  },
+  "2480": {
+   "decodable": true,
+   "fields": [
+    [
+     "channelId",
+     "u8"
+    ],
+    [
+     "acAdc",
+     "u32"
+    ],
+    [
+     "acCurrentPa",
+     "u32"
+    ],
+    [
+     "dcAdc",
+     "u32"
+    ],
+    [
+     "dcCurrentPa",
+     "u32"
+    ]
+   ],
+   "name": "Max8614xChannelStats"
+  },
+  "2481": {
+   "decodable": true,
+   "fields": [
+    [
+     "channelId",
+     "u8"
+    ],
+    [
+     "ledValue",
+     "u8"
+    ],
+    [
+     "ledRange",
+     "u8"
+    ],
+    [
+     "adcRange",
+     "u8"
+    ]
+   ],
+   "name": "Max8614xChannelConfig"
+  },
+  "2482": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u32"
+    ]
+   ],
+   "name": "Max8614xR"
+  },
+  "2483": {
+   "decodable": true,
+   "fields": [
+    [
+     "mac",
+     "u8[]"
+    ]
+   ],
+   "name": "MacBytes"
+  },
+  "2484": {
+   "decodable": true,
+   "fields": [
+    [
+     "isCartridgeInserted",
+     "u8"
+    ]
+   ],
+   "name": "IsCartridgeInserted"
+  },
+  "2485": {
+   "decodable": true,
+   "fields": [
+    [
+     "isHoodOpened",
+     "u8"
+    ]
+   ],
+   "name": "IsHoodOpened"
+  },
+  "2486": {
+   "decodable": true,
+   "fields": [
+    [
+     "channelId",
+     "u8"
+    ],
+    [
+     "channelName",
+     "str"
+    ],
+    [
+     "stdAdc",
+     "u32"
+    ],
+    [
+     "stdCurrentPa",
+     "u32"
+    ],
+    [
+     "avgAdc",
+     "i32"
+    ],
+    [
+     "avgCurrentPa",
+     "i32"
+    ],
+    [
+     "ledValue",
+     "u16"
+    ],
+    [
+     "adcRange",
+     "u8"
+    ]
+   ],
+   "name": "Max8617xChannelStats"
+  },
+  "2487": {
+   "decodable": true,
+   "fields": [
+    [
+     "valueUv",
+     "i32"
+    ],
+    [
+     "valueAdc",
+     "i32"
+    ]
+   ],
+   "name": "Mcp3422MeasureResult"
+  },
+  "2488": {
+   "decodable": true,
+   "fields": [
+    [
+     "tempQ7",
+     "i16"
+    ],
+    [
+     "integer",
+     "i16"
+    ],
+    [
+     "fraction",
+     "i16"
+    ]
+   ],
+   "name": "As6221MeasureResult"
+  },
+  "2489": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "i16"
+    ],
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "AlgoParam"
+  },
+  "2490": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "Stairs"
+  },
+  "2491": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "MoveHands"
+  },
+  "2492": {
+   "decodable": true,
+   "fields": [
+    [
+     "effectiveExpiryDate",
+     "u64"
+    ],
+    [
+     "printedExpiryDate",
+     "u64"
+    ]
+   ],
+   "name": "CartridgeExpiryDate"
+  },
+  "2493": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "WorkoutMaxNumber"
+  },
+  "2494": {
+   "decodable": true,
+   "fields": [
+    [
+     "tempQ7",
+     "i16"
+    ],
+    [
+     "integer",
+     "i16"
+    ],
+    [
+     "fraction",
+     "i16"
+    ]
+   ],
+   "name": "Tmp117MeasureResult"
+  },
+  "2495": {
+   "decodable": true,
+   "fields": [
+    [
+     "valueUv",
+     "i32"
+    ],
+    [
+     "valueAdc",
+     "i32"
+    ]
+   ],
+   "name": "Sn19020x6MeasureResult"
+  },
+  "2496": {
+   "decodable": true,
+   "fields": [
+    [
+     "tempQ7",
+     "i16"
+    ],
+    [
+     "integer",
+     "i16"
+    ],
+    [
+     "fraction",
+     "i16"
+    ]
+   ],
+   "name": "SkinTemperatureMeasureResult"
+  },
+  "2497": {
+   "decodable": true,
+   "fields": [
+    [
+     "valueUv",
+     "i32"
+    ],
+    [
+     "valueAdc",
+     "i32"
+    ]
+   ],
+   "name": "FluxSensorMeasureResult"
+  },
+  "2498": {
+   "decodable": true,
+   "fields": [
+    [
+     "platformRandom",
+     "bytes"
+    ]
+   ],
+   "name": "DeviceChallengeRequest"
+  },
+  "2499": {
+   "decodable": true,
+   "fields": [
+    [
+     "platformRandom",
+     "bytes"
+    ],
+    [
+     "deviceRandom",
+     "bytes"
+    ],
+    [
+     "signatureAlgoId",
+     "u32"
+    ]
+   ],
+   "name": "DeviceChallengeReply"
+  },
+  "2500": {
+   "decodable": true,
+   "fields": [
+    [
+     "data",
+     "bytes"
+    ]
+   ],
+   "name": "DeviceChallengeSignature"
+  },
+  "2501": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u8"
+    ],
+    [
+     "status",
+     "u8"
+    ],
+    [
+     "arg",
+     "u32"
+    ]
+   ],
+   "name": "FactoryTestDsc"
+  },
+  "2502": {
+   "decodable": true,
+   "fields": [
+    [
+     "algo",
+     "u8"
+    ],
+    [
+     "attrib",
+     "u8"
+    ],
+    [
+     "temperature",
+     "i32"
+    ]
+   ],
+   "name": "VasistasCbt"
+  },
+  "2503": {
+   "decodable": true,
+   "fields": [
+    [
+     "mode",
+     "u8"
+    ]
+   ],
+   "name": "CleansingModeStart"
+  },
+  "2504": {
+   "decodable": true,
+   "fields": [
+    [
+     "status",
+     "u8"
+    ],
+    [
+     "timeoutWaitMixtureSec",
+     "u32"
+    ],
+    [
+     "timeoutCleansingOngoingSec",
+     "u32"
+    ]
+   ],
+   "name": "CleansingModeStatus"
+  },
+  "2505": {
+   "decodable": true,
+   "fields": [
+    [
+     "tag",
+     "u16"
+    ],
+    [
+     "channelName",
+     "str"
+    ],
+    [
+     "avgPaperma",
+     "i32"
+    ],
+    [
+     "avgAdc",
+     "i32"
+    ],
+    [
+     "stdAdc",
+     "u32"
+    ],
+    [
+     "ledValue",
+     "u16"
+    ],
+    [
+     "adcRange",
+     "u8"
+    ],
+    [
+     "ledRange",
+     "u8"
+    ],
+    [
+     "agcChanges",
+     "u8"
+    ]
+   ],
+   "name": "Max86173ChannelStats"
+  },
+  "2506": {
+   "decodable": true,
+   "fields": [
+    [
+     "reelChar",
+     "str"
+    ]
+   ],
+   "name": "GreentegSensitivityBin"
+  },
+  "2507": {
+   "decodable": true,
+   "fields": [
+    [
+     "numerator",
+     "u16"
+    ],
+    [
+     "denominator",
+     "u16"
+    ]
+   ],
+   "name": "DigitalCrownScaleFactor"
+  },
+  "2508": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u16"
+    ]
+   ],
+   "name": "SymptomType"
+  },
+  "2509": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u32"
+    ],
+    [
+     "activated",
+     "u8"
+    ],
+    [
+     "timestamp",
+     "u32"
+    ],
+    [
+     "label",
+     "str"
+    ]
+   ],
+   "name": "SymptomListItem"
+  },
+  "2510": {
+   "decodable": true,
+   "fields": [
+    [
+     "start",
+     "u32"
+    ],
+    [
+     "confirmedStart",
+     "u32"
+    ],
+    [
+     "confirmedEnd",
+     "u32"
+    ],
+    [
+     "predictedPeriodStart",
+     "u32"
+    ],
+    [
+     "predictedPeriodEnd",
+     "u32"
+    ],
+    [
+     "predictedOvulationStart",
+     "u32"
+    ],
+    [
+     "predictedOvulationEnd",
+     "u32"
+    ]
+   ],
+   "name": "CycleTrackingCycle"
+  },
+  "2511": {
+   "decodable": true,
+   "fields": [
+    [
+     "durationOnMs",
+     "u16"
+    ],
+    [
+     "durationOffMs",
+     "u16"
+    ],
+    [
+     "nbLoop",
+     "u8"
+    ]
+   ],
+   "name": "VibratorSetSimple"
+  },
+  "2512": {
+   "decodable": true,
+   "fields": [
+    [
+     "timestamp",
+     "u32"
+    ]
+   ],
+   "name": "CycleTrackingMenstruationStart"
+  },
+  "2513": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u32"
+    ]
+   ],
+   "name": "DeviceStatus"
+  },
+  "2514": {
+   "decodable": true,
+   "fields": [
+    [
+     "day0",
+     "u32"
+    ],
+    [
+     "day1",
+     "u32"
+    ],
+    [
+     "day2",
+     "u32"
+    ],
+    [
+     "day3",
+     "u32"
+    ],
+    [
+     "day4",
+     "u32"
+    ],
+    [
+     "day5",
+     "u32"
+    ],
+    [
+     "day6",
+     "u32"
+    ],
+    [
+     "historyType",
+     "u8"
+    ]
+   ],
+   "name": "TrackerHistory"
+  },
+  "2515": {
+   "decodable": true,
+   "fields": [
+    [
+     "deviceRandom",
+     "bytes"
+    ]
+   ],
+   "name": "SecureFwupdateRand"
+  },
+  "2516": {
+   "decodable": true,
+   "fields": [
+    [
+     "sha512",
+     "bytes"
+    ],
+    [
+     "signEd25519",
+     "bytes"
+    ]
+   ],
+   "name": "SecureFwupdateSign"
+  },
+  "2517": {
+   "decodable": true,
+   "fields": [
+    [
+     "startTime",
+     "u32"
+    ],
+    [
+     "endTime",
+     "u32"
+    ],
+    [
+     "id",
+     "u16"
+    ],
+    [
+     "status",
+     "u16"
+    ]
+   ],
+   "name": "FeatureTags"
+  },
+  "2518": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ]
+   ],
+   "name": "GreentegIntegrationFactor"
+  },
+  "2519": {
+   "decodable": true,
+   "fields": [
+    [
+     "bytes",
+     "u8[]"
+    ]
+   ],
+   "name": "BleIrk"
+  },
+  "2520": {
+   "decodable": true,
+   "fields": [
+    [
+     "hr",
+     "u8"
+    ],
+    [
+     "sdnn",
+     "u16"
+    ],
+    [
+     "rmssd",
+     "u16"
+    ],
+    [
+     "quality",
+     "u8"
+    ]
+   ],
+   "name": "VasistasHrv"
+  },
+  "2521": {
+   "decodable": true,
+   "fields": [
+    [
+     "rr",
+     "u16"
+    ]
+   ],
+   "name": "VasistasRr"
+  },
+  "2522": {
+   "decodable": true,
+   "fields": [
+    [
+     "activitySubcategory",
+     "u16"
+    ],
+    [
+     "level",
+     "u16"
+    ]
+   ],
+   "name": "VasistasActivityType"
+  },
+  "2523": {
+   "decodable": true,
+   "fields": [
+    [
+     "hrMaxAvg",
+     "u8"
+    ],
+    [
+     "hrMinAvg",
+     "u8"
+    ],
+    [
+     "inPeriodDs",
+     "u8"
+    ],
+    [
+     "exPeriodDs",
+     "u8"
+    ],
+    [
+     "inPeriodTargetS",
+     "u8"
+    ],
+    [
+     "exPeriodTargetS",
+     "u8"
+    ],
+    [
+     "durationTarget",
+     "u8"
+    ],
+    [
+     "isFromEcg",
+     "u8"
+    ],
+    [
+     "hrQuality",
+     "u8"
+    ]
+   ],
+   "name": "VasistasDbt"
+  },
+  "2524": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u8"
+    ],
+    [
+     "value",
+     "i32"
+    ],
+    [
+     "factory",
+     "u8"
+    ]
+   ],
+   "name": "GreentegParameter"
+  },
+  "2525": {
+   "decodable": true,
+   "fields": [
+    [
+     "x",
+     "i16"
+    ],
+    [
+     "y",
+     "i16"
+    ],
+    [
+     "z",
+     "i16"
+    ]
+   ],
+   "name": "AccelerometerValues"
+  },
+  "2526": {
+   "decodable": true,
+   "fields": [
+    [
+     "timeout",
+     "i16"
+    ],
+    [
+     "gpioStr",
+     "str"
+    ]
+   ],
+   "name": "PushButtonTestParameter"
+  },
+  "2527": {
+   "decodable": true,
+   "fields": [
+    [
+     "status",
+     "i8"
+    ]
+   ],
+   "name": "PushButtonTestStatus"
+  },
+  "2528": {
+   "decodable": true,
+   "fields": [
+    [
+     "mode",
+     "str"
+    ],
+    [
+     "channelId",
+     "u8"
+    ],
+    [
+     "channelName",
+     "str"
+    ],
+    [
+     "avgAdc",
+     "i32"
+    ],
+    [
+     "stdAdc",
+     "u32"
+    ],
+    [
+     "ledCurrentMA",
+     "u16"
+    ],
+    [
+     "adcRange",
+     "u8"
+    ],
+    [
+     "ledRange",
+     "u8"
+    ],
+    [
+     "avgPaperma",
+     "i32"
+    ],
+    [
+     "channelTint",
+     "u8"
+    ]
+   ],
+   "name": "Max8619xChannelStats"
+  },
+  "256": {
+   "decodable": true,
+   "fields": [],
+   "name": "Null"
+  },
+  "257": {
+   "decodable": true,
+   "fields": [
+    [
+     "vid",
+     "u16"
+    ],
+    [
+     "pid",
+     "u16"
+    ],
+    [
+     "name",
+     "str"
+    ],
+    [
+     "mac",
+     "str"
+    ],
+    [
+     "secret",
+     "str"
+    ],
+    [
+     "hardVersion",
+     "u32"
+    ],
+    [
+     "mfgId",
+     "str"
+    ],
+    [
+     "blVersion",
+     "u32"
+    ],
+    [
+     "softVersion",
+     "u32"
+    ],
+    [
+     "rescueVersion",
+     "u32"
+    ]
+   ],
+   "name": "ProbeReply"
+  },
+  "258": {
+   "decodable": true,
+   "fields": [
+    [
+     "ssid",
+     "str"
+    ]
+   ],
+   "name": "WifiScanParam"
+  },
+  "259": {
+   "decodable": true,
+   "fields": [
+    [
+     "ssid",
+     "str"
+    ],
+    [
+     "rssi",
+     "i8"
+    ],
+    [
+     "authFlags",
+     "u16"
+    ]
+   ],
+   "name": "WifiApScan"
+  },
+  "260": {
+   "decodable": true,
+   "fields": [
+    [
+     "ssid",
+     "str"
+    ],
+    [
+     "password",
+     "str"
+    ]
+   ],
+   "name": "WifiApConnect"
+  },
+  "261": {
+   "decodable": true,
+   "fields": [
+    [
+     "ip",
+     "bytes"
+    ],
+    [
+     "mask",
+     "u32"
+    ],
+    [
+     "gatewayIp",
+     "bytes"
+    ],
+    [
+     "dnsIp",
+     "bytes"
+    ],
+    [
+     "proxyIp",
+     "bytes"
+    ],
+    [
+     "proxyPort",
+     "u16"
+    ]
+   ],
+   "name": "IpSettings"
+  },
+  "262": {
+   "decodable": true,
+   "fields": [
+    [
+     "wifi",
+     "u8"
+    ],
+    [
+     "dhcp",
+     "u8"
+    ],
+    [
+     "dnsResolv",
+     "u8"
+    ],
+    [
+     "webSrvIp",
+     "str"
+    ],
+    [
+     "http",
+     "u8"
+    ],
+    [
+     "wsAssoc",
+     "u8"
+    ],
+    [
+     "blindcode",
+     "u32"
+    ]
+   ],
+   "name": "WifiConnectResult"
+  },
+  "263": {
+   "decodable": true,
+   "fields": [
+    [
+     "percent",
+     "u16"
+    ]
+   ],
+   "name": "BatteryPercent"
+  },
+  "264": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "rc",
+     "i8"
+    ],
+    [
+     "country",
+     "str"
+    ]
+   ],
+   "name": "WifiCountry"
+  },
+  "265": {
+   "decodable": true,
+   "fields": [
+    [
+     "octet",
+     "str"
+    ]
+   ],
+   "name": "Ip"
+  },
+  "266": {
+   "decodable": true,
+   "fields": [
+    [
+     "octet",
+     "u8[]"
+    ]
+   ],
+   "name": "Bssid"
+  },
+  "267": {
+   "decodable": true,
+   "fields": [
+    [
+     "octet",
+     "u8[]"
+    ]
+   ],
+   "name": "Wpakey"
+  },
+  "268": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "rc",
+     "i8"
+    ],
+    [
+     "delay",
+     "i32"
+    ]
+   ],
+   "name": "Wifidelay"
+  },
+  "269": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "rc",
+     "i8"
+    ],
+    [
+     "flags",
+     "i32"
+    ]
+   ],
+   "name": "Ifsettings"
+  },
+  "270": {
+   "decodable": true,
+   "fields": [
+    [
+     "enable",
+     "i8"
+    ]
+   ],
+   "name": "WifiEnable"
+  },
+  "271": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "rc",
+     "i8"
+    ],
+    [
+     "iface",
+     "i8"
+    ],
+    [
+     "state",
+     "u16"
+    ]
+   ],
+   "name": "Ifstate"
+  },
+  "272": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "u16"
+    ],
+    [
+     "err",
+     "i32"
+    ]
+   ],
+   "name": "Cmderror"
+  },
+  "273": {
+   "decodable": true,
+   "fields": [
+    [
+     "key",
+     "i32"
+    ],
+    [
+     "valInt",
+     "i32"
+    ],
+    [
+     "valStr",
+     "str"
+    ]
+   ],
+   "name": "ConnectResultExt"
+  },
+  "274": {
+   "decodable": true,
+   "fields": [
+    [
+     "data",
+     "str"
+    ]
+   ],
+   "name": "ScaleSession"
+  },
+  "276": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "u8"
+    ],
+    [
+     "rc",
+     "i8"
+    ]
+   ],
+   "name": "StoredMeasureAction"
+  },
+  "277": {
+   "decodable": true,
+   "fields": [
+    [
+     "cnt",
+     "i16"
+    ],
+    [
+     "oldestMeasTime",
+     "i32"
+    ],
+    [
+     "wifiConfigured",
+     "i8"
+    ]
+   ],
+   "name": "StoredMeasureStatus"
+  },
+  "278": {
+   "decodable": true,
+   "fields": [
+    [
+     "uid",
+     "u32"
+    ],
+    [
+     "userIdCnt",
+     "u8"
+    ],
+    [
+     "userId",
+     "u32[]"
+    ],
+    [
+     "attrib",
+     "u8"
+    ],
+    [
+     "time",
+     "u32"
+    ]
+   ],
+   "name": "StoredMeasureMeta"
+  },
+  "279": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "i32"
+    ],
+    [
+     "type",
+     "u16"
+    ],
+    [
+     "exponent",
+     "i16"
+    ]
+   ],
+   "name": "StoredMeasureData"
+  },
+  "280": {
+   "decodable": true,
+   "fields": [
+    [
+     "reason",
+     "u16"
+    ]
+   ],
+   "name": "ConnectReason"
+  },
+  "281": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "u8"
+    ],
+    [
+     "rc",
+     "i8"
+    ],
+    [
+     "type",
+     "u16"
+    ],
+    [
+     "unit",
+     "u16"
+    ]
+   ],
+   "name": "UserUnit"
+  },
+  "282": {
+   "decodable": true,
+   "fields": [
+    [
+     "firstname",
+     "str"
+    ],
+    [
+     "userId",
+     "u32"
+    ],
+    [
+     "pictoId",
+     "u32"
+    ]
+   ],
+   "name": "UserInfo"
+  },
+  "283": {
+   "decodable": true,
+   "fields": [
+    [
+     "buf",
+     "str"
+    ]
+   ],
+   "name": "DblibDump"
+  },
+  "284": {
+   "decodable": true,
+   "fields": [
+    [
+     "token",
+     "str"
+    ]
+   ],
+   "name": "AssocToken"
+  },
+  "285": {
+   "decodable": true,
+   "fields": [
+    [
+     "buf",
+     "bytes"
+    ]
+   ],
+   "name": "DebugDumpData"
+  },
+  "286": {
+   "decodable": true,
+   "fields": [
+    [
+     "mask",
+     "u32"
+    ]
+   ],
+   "name": "DebugDumpMask"
+  },
+  "287": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u32"
+    ],
+    [
+     "size",
+     "u32"
+    ]
+   ],
+   "name": "DebugDumpType"
+  },
+  "288": {
+   "decodable": true,
+   "fields": [
+    [
+     "support",
+     "u8"
+    ]
+   ],
+   "name": "CommSupport"
+  },
+  "289": {
+   "decodable": true,
+   "fields": [
+    [
+     "locale",
+     "str"
+    ]
+   ],
+   "name": "LocaleSet"
+  },
+  "290": {
+   "decodable": true,
+   "fields": [
+    [
+     "mac",
+     "str"
+    ],
+    [
+     "challenge",
+     "bytes"
+    ]
+   ],
+   "name": "ProbeChallenge"
+  },
+  "291": {
+   "decodable": true,
+   "fields": [
+    [
+     "answer",
+     "bytes"
+    ]
+   ],
+   "name": "ProbeChallengeResponse"
+  },
+  "292": {
+   "decodable": true,
+   "fields": [
+    [
+     "voltageMv",
+     "i16"
+    ]
+   ],
+   "name": "BatteryVoltageMv"
+  },
+  "293": {
+   "decodable": true,
+   "fields": [
+    [
+     "reason",
+     "u32"
+    ]
+   ],
+   "name": "DebugDumpIgnoreData"
+  },
+  "294": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u8"
+    ]
+   ],
+   "name": "AlarmId"
+  },
+  "295": {
+   "decodable": true,
+   "fields": [
+    [
+     "nb",
+     "u8"
+    ]
+   ],
+   "name": "NbAlarm"
+  },
+  "296": {
+   "decodable": true,
+   "fields": [
+    [
+     "err",
+     "i32"
+    ],
+    [
+     "total",
+     "i32"
+    ],
+    [
+     "free",
+     "i32"
+    ],
+    [
+     "used",
+     "i32"
+    ]
+   ],
+   "name": "PlsReturnCode"
+  },
+  "297": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u16"
+    ],
+    [
+     "timestamp",
+     "u32"
+    ]
+   ],
+   "name": "PlsStation"
+  },
+  "298": {
+   "decodable": true,
+   "fields": [
+    [
+     "os",
+     "u8"
+    ],
+    [
+     "app",
+     "u8"
+    ],
+    [
+     "version",
+     "u32"
+    ]
+   ],
+   "name": "AppProbe"
+  },
+  "299": {
+   "decodable": true,
+   "fields": [
+    [
+     "algo",
+     "u8"
+    ]
+   ],
+   "name": "StoredMeasureMetaExtend"
+  },
+  "300": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "FactoryState"
+  },
+  "301": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "DebugDumpFormat"
+  },
+  "302": {
+   "decodable": true,
+   "fields": [
+    [
+     "mode",
+     "i32"
+    ]
+   ],
+   "name": "FactoryResetMode"
+  },
+  "303": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "TrackerWearPos"
+  },
+  "304": {
+   "decodable": true,
+   "fields": [
+    [
+     "tamb",
+     "i32"
+    ],
+    [
+     "tbody",
+     "i32[]"
+    ]
+   ],
+   "name": "CaptureSct01"
+  },
+  "307": {
+   "decodable": true,
+   "fields": [
+    [
+     "mask",
+     "u32"
+    ]
+   ],
+   "name": "FeatureMask"
+  },
+  "308": {
+   "decodable": true,
+   "fields": [
+    [
+     "userId",
+     "u32"
+    ],
+    [
+     "height",
+     "u16"
+    ],
+    [
+     "age",
+     "u16"
+    ],
+    [
+     "sex",
+     "u8"
+    ],
+    [
+     "fatmethod",
+     "u8"
+    ]
+   ],
+   "name": "ScaleMedappUserInfo"
+  },
+  "309": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u32"
+    ],
+    [
+     "secret",
+     "str"
+    ]
+   ],
+   "name": "AccountKey"
+  },
+  "310": {
+   "decodable": true,
+   "fields": [
+    [
+     "secret",
+     "str"
+    ]
+   ],
+   "name": "AdvKey"
+  },
+  "311": {
+   "decodable": true,
+   "fields": [
+    [
+     "high",
+     "u32"
+    ],
+    [
+     "low",
+     "u32"
+    ]
+   ],
+   "name": "McuId"
+  },
+  "312": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "str"
+    ]
+   ],
+   "name": "SensorId"
+  },
+  "313": {
+   "decodable": true,
+   "fields": [
+    [
+     "version",
+     "u32"
+    ],
+    [
+     "subversion",
+     "u32"
+    ],
+    [
+     "companyId",
+     "u32"
+    ]
+   ],
+   "name": "SoftdeviceVersion"
+  },
+  "314": {
+   "decodable": true,
+   "fields": [
+    [
+     "mode",
+     "u8"
+    ]
+   ],
+   "name": "HrAutoAlgo"
+  },
+  "315": {
+   "decodable": true,
+   "fields": [
+    [
+     "temperature",
+     "u32"
+    ],
+    [
+     "humidity",
+     "u32"
+    ]
+   ],
+   "name": "RhTemp"
+  },
+  "316": {
+   "decodable": true,
+   "fields": [
+    [
+     "screenNb",
+     "u32[]"
+    ]
+   ],
+   "name": "WorkoutScreenList"
+  },
+  "317": {
+   "decodable": true,
+   "fields": [
+    [
+     "id",
+     "u32"
+    ],
+    [
+     "version",
+     "u8"
+    ],
+    [
+     "name",
+     "str"
+    ],
+    [
+     "faceMode",
+     "u8"
+    ],
+    [
+     "flag",
+     "u16"
+    ]
+   ],
+   "name": "WorkoutScreenMetadata"
+  },
+  "318": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "bytes"
+    ]
+   ],
+   "name": "WorkoutScreenGlyphData"
+  },
+  "319": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "str"
+    ]
+   ],
+   "name": "WorkoutScreenName"
+  },
+  "320": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u16"
+    ],
+    [
+     "reserved",
+     "u16"
+    ]
+   ],
+   "name": "SyncRequest"
+  },
+  "321": {
+   "decodable": true,
+   "fields": [
+    [
+     "status",
+     "u16"
+    ]
+   ],
+   "name": "WorkoutGpsStatus"
+  },
+  "322": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u8"
+    ]
+   ],
+   "name": "Silent"
+  },
+  "323": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "u16"
+    ],
+    [
+     "samplingFreq",
+     "u16"
+    ],
+    [
+     "format",
+     "u8"
+    ],
+    [
+     "size",
+     "u8"
+    ],
+    [
+     "resolution",
+     "u8"
+    ],
+    [
+     "channel",
+     "u8"
+    ]
+   ],
+   "name": "StoredSignalMeta"
+  },
+  "324": {
+   "decodable": true,
+   "fields": [
+    [
+     "samples",
+     "bytes"
+    ]
+   ],
+   "name": "StoredSignalData"
+  },
+  "325": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u32"
+    ]
+   ],
+   "name": "Id"
+  },
+  "326": {
+   "decodable": true,
+   "fields": [
+    [
+     "duration",
+     "u32"
+    ],
+    [
+     "totalSize",
+     "u32"
+    ],
+    [
+     "filterBank",
+     "u32"
+    ]
+   ],
+   "name": "StoredSignalMetaExtend"
+  },
+  "327": {
+   "decodable": true,
+   "fields": [
+    [
+     "offset",
+     "i32"
+    ],
+    [
+     "gain",
+     "i32"
+    ],
+    [
+     "qfix",
+     "u32"
+    ]
+   ],
+   "name": "UnitConversionParameters"
+  },
+  "32769": {
+   "decodable": true,
+   "fields": [
+    [
+     "prog",
+     "u32"
+    ]
+   ],
+   "name": "SettingsChanged"
+  },
+  "328": {
+   "decodable": true,
+   "fields": [
+    [
+     "userid",
+     "u32"
+    ],
+    [
+     "startTs",
+     "u32"
+    ],
+    [
+     "endTs",
+     "u32"
+    ],
+    [
+     "id",
+     "u32"
+    ],
+    [
+     "displayStyle",
+     "u8"
+    ],
+    [
+     "msg",
+     "str"
+    ]
+   ],
+   "name": "CustoScreenMetadata"
+  },
+  "329": {
+   "decodable": true,
+   "fields": [
+    [
+     "type",
+     "i32"
+    ],
+    [
+     "version",
+     "i32"
+    ]
+   ],
+   "name": "AlgorithmVersion"
+  },
+  "330": {
+   "decodable": true,
+   "fields": [
+    [
+     "version",
+     "i32"
+    ]
+   ],
+   "name": "FirmwareVersion"
+  },
+  "331": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "u8"
+    ]
+   ],
+   "name": "RawDataCmd"
+  },
+  "332": {
+   "decodable": true,
+   "fields": [
+    [
+     "value",
+     "u32"
+    ]
+   ],
+   "name": "SignalAttribut"
+  },
+  "513": {
+   "decodable": true,
+   "fields": [
+    [
+     "flags",
+     "u8"
+    ],
+    [
+     "txant",
+     "i8"
+    ],
+    [
+     "rxant",
+     "i8"
+    ]
+   ],
+   "name": "WifiAnt"
+  },
+  "514": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "value",
+     "i8"
+    ],
+    [
+     "rc",
+     "i8"
+    ]
+   ],
+   "name": "Backlight"
+  },
+  "515": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "value",
+     "i8"
+    ],
+    [
+     "rc",
+     "i8"
+    ]
+   ],
+   "name": "Lcd"
+  },
+  "516": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "bank",
+     "i8"
+    ],
+    [
+     "gpio",
+     "i8"
+    ],
+    [
+     "mode",
+     "i8"
+    ],
+    [
+     "state",
+     "i8"
+    ],
+    [
+     "rc",
+     "i8"
+    ]
+   ],
+   "name": "Gpio"
+  },
+  "517": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "key",
+     "str"
+    ],
+    [
+     "val1",
+     "str"
+    ],
+    [
+     "val2",
+     "str"
+    ],
+    [
+     "val3",
+     "str"
+    ],
+    [
+     "rc",
+     "i8"
+    ]
+   ],
+   "name": "Perso"
+  },
+  "518": {
+   "decodable": true,
+   "fields": [
+    [
+     "val",
+     "u32"
+    ]
+   ],
+   "name": "Uint32"
+  },
+  "519": {
+   "decodable": true,
+   "fields": [
+    [
+     "val",
+     "str"
+    ]
+   ],
+   "name": "WppString"
+  },
+  "520": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "volume1",
+     "i8"
+    ],
+    [
+     "volume2",
+     "i8"
+    ],
+    [
+     "result",
+     "i8"
+    ],
+    [
+     "rc",
+     "i8"
+    ]
+   ],
+   "name": "Audiotest"
+  },
+  "521": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "adc",
+     "u32"
+    ],
+    [
+     "dac",
+     "u32"
+    ],
+    [
+     "time",
+     "u32"
+    ],
+    [
+     "noiseMean",
+     "u32"
+    ],
+    [
+     "noisePeak",
+     "u32"
+    ],
+    [
+     "deltaMax",
+     "u32"
+    ],
+    [
+     "rc",
+     "i8"
+    ]
+   ],
+   "name": "Weighttest"
+  },
+  "522": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "bank",
+     "i8"
+    ],
+    [
+     "adc",
+     "i8"
+    ],
+    [
+     "val",
+     "u32"
+    ],
+    [
+     "sample",
+     "u32"
+    ],
+    [
+     "rc",
+     "i8"
+    ]
+   ],
+   "name": "Adc"
+  },
+  "523": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "bank",
+     "i8"
+    ],
+    [
+     "dac",
+     "i8"
+    ],
+    [
+     "val",
+     "u32"
+    ],
+    [
+     "rc",
+     "i8"
+    ]
+   ],
+   "name": "Dac"
+  },
+  "524": {
+   "decodable": true,
+   "fields": [
+    [
+     "factoryG",
+     "u32"
+    ],
+    [
+     "dac",
+     "i32[]"
+    ],
+    [
+     "cell50",
+     "i32[]"
+    ],
+    [
+     "cell100",
+     "i32[]"
+    ],
+    [
+     "cell150",
+     "i32[]"
+    ]
+   ],
+   "name": "WeightCal"
+  },
+  "525": {
+   "decodable": true,
+   "fields": [
+    [
+     "rc",
+     "i8"
+    ],
+    [
+     "cmd",
+     "u32"
+    ],
+    [
+     "set",
+     "u8"
+    ],
+    [
+     "buf",
+     "str"
+    ]
+   ],
+   "name": "Wl"
+  },
+  "526": {
+   "decodable": true,
+   "fields": [
+    [
+     "rc",
+     "i8"
+    ],
+    [
+     "cmd",
+     "u8"
+    ],
+    [
+     "re",
+     "i32"
+    ],
+    [
+     "ri",
+     "i32"
+    ],
+    [
+     "modZ",
+     "i32"
+    ]
+   ],
+   "name": "Zmeter"
+  },
+  "527": {
+   "decodable": true,
+   "fields": [
+    [
+     "index",
+     "u8"
+    ],
+    [
+     "freq",
+     "i32"
+    ],
+    [
+     "iCr",
+     "i32[]"
+    ],
+    [
+     "uCr",
+     "i32[]"
+    ],
+    [
+     "phCr",
+     "i32[]"
+    ]
+   ],
+   "name": "ZmeterCal"
+  },
+  "528": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "rc",
+     "i8"
+    ]
+   ],
+   "name": "Spiflash"
+  },
+  "529": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "rc",
+     "i8"
+    ],
+    [
+     "val",
+     "u32"
+    ]
+   ],
+   "name": "Rtc"
+  },
+  "530": {
+   "decodable": true,
+   "fields": [
+    [
+     "zWeight",
+     "i32"
+    ],
+    [
+     "weight",
+     "i32[]"
+    ],
+    [
+     "re",
+     "i32"
+    ],
+    [
+     "ri",
+     "i32"
+    ]
+   ],
+   "name": "WeightVerif"
+  },
+  "531": {
+   "decodable": true,
+   "fields": [
+    [
+     "dev",
+     "u8"
+    ],
+    [
+     "offset",
+     "u32"
+    ],
+    [
+     "len",
+     "u32"
+    ]
+   ],
+   "name": "Dump"
+  },
+  "532": {
+   "decodable": true,
+   "fields": [
+    [
+     "dev",
+     "u16"
+    ],
+    [
+     "rc",
+     "i8"
+    ]
+   ],
+   "name": "Selftest"
+  },
+  "533": {
+   "decodable": true,
+   "fields": [
+    [
+     "cmd",
+     "i8"
+    ],
+    [
+     "slot",
+     "i16"
+    ],
+    [
+     "reserved",
+     "i32"
+    ]
+   ],
+   "name": "Slot"
+  },
+  "534": {
+   "decodable": true,
+   "fields": [
+    [
+     "status",
+     "u8"
+    ],
+    [
+     "security",
+     "u8"
+    ],
+    [
+     "ssid",
+     "str"
+    ],
+    [
+     "passphrase",
+     "str"
+    ]
+   ],
+   "name": "IapWci"
+  },
+  "535": {
+   "decodable": true,
+   "fields": [
+    [
+     "val",
+     "i32"
+    ]
+   ],
+   "name": "Int32"
+  },
+  "536": {
+   "decodable": true,
+   "fields": [
+    [
+     "val",
+     "u64"
+    ]
+   ],
+   "name": "Uint64"
+  }
+ }
+}
