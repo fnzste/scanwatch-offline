@@ -1,0 +1,18 @@
+[project]
+name = "scanwatch-offline"
+version = "0.1.0"
+description = "Offline prototype for the Withings ScanWatch 2"
+requires-python = ">=3.12"
+dependencies = ["bleak==2.1.1"]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["proto"]
+testpaths = ["proto/tests"]
+
+[tool.pyright]
+extraPaths = ["proto"]
+venvPath = "."
+venv = ".venv"
