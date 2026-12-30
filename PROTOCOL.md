@@ -292,7 +292,7 @@ Parameter hoch.
   auf Kanal 4 schlägt dann mit GATT 133 fehl → Services neu suchen, erneut aktivieren → funktioniert.
 - Danach WPP über **Kanal 4** (wie `jg3` in der App).
 - Zweck: Voraussetzung für Benachrichtigungen. Die App stellt dafür einen eigenen GATT-Server bereit
-  (`ue0` „AncsBleServer“, Service `10000057-5749-5448-0037-000000000000`, Characteristics `…59` Write,
+  (`ue0` „AncsBleServer“, Service `10000057-5749-5448-0037-000000000000`, Characteristics `…58` Write,
   `…59` und `…5a` Notify).
 
 ## 8c. Benachrichtigungen (beobachtet 2026-11-05, Pixel 6 / FW 3411)
