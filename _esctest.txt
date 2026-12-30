@@ -1,5 +1,0 @@
-line1 backslash-n literal: a
-b
-line2 quote: say "hi"
-line3 backslash: C:\path
-line4 unicode single-escape: café
