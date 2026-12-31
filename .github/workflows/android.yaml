@@ -46,7 +46,7 @@ jobs:
       - name: Determine version
         run: |
           set -euo pipefail
-          .gitea/scripts/next-version.sh | tee -a "$GITHUB_ENV"
+          bash .gitea/scripts/next-version.sh | tee -a "$GITHUB_ENV"
 
       - name: Decode signing keystore
         env:
