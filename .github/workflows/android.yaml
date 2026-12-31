@@ -65,7 +65,7 @@ jobs:
           SCANWATCH_KEY_ALIAS: scanwatch
         run: |
           set -euo pipefail
-          ./gradlew --no-daemon --console=plain -Dorg.gradle.java.home="$JAVA_HOME" \
+          bash gradlew --no-daemon --console=plain -Dorg.gradle.java.home="$JAVA_HOME" \
             -PappVersion="$VERSION" :app:testDebugUnitTest :app:assembleRelease
           APK="$RUNNER_TEMP/scanwatch-offline-$VERSION.apk"
           cp app/build/outputs/apk/release/app-release.apk "$APK"
@@ -101,6 +101,6 @@ jobs:
           ID="$(echo "$REL" | python3 -c 'import sys,json; print(json.load(sys.stdin)["id"])')"
           for f in "$APK" "$APK.sha256"; do
             curl -fsS -X POST -H "Authorization: token $TOKEN" -F "attachment=@$f" \
-              "$API/releases/$ID/assets?name=$(basename "$f")" >/dev/null
+             "$API/releases/$ID/assets?name=$(basename "$f")" >/dev/null
           done
           echo "Release $TAG created with $(basename "$APK")"
