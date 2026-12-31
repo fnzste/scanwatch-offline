@@ -8,35 +8,33 @@ alle Daten bleiben auf dem Handy.
 - Vorgehen und Stand: [`PLAN.md`](PLAN.md)
 - Protokoll der Uhr: [`PROTOCOL.md`](PROTOCOL.md), Belege: [`FINDINGS.md`](FINDINGS.md)
 - App-Quellcode: [`android/`](android/), Python-Prototyp: [`proto/`](proto/)
+- Lizenz: [MIT](LICENSE)
+- Entwickelt per Reverse Engineering zur Herstellung von Interoperabilität (eigener Code, keine
+  Withings-Binärdateien oder dekompilierter Code im Repo)
+
+Haupt-Repo ist [GitHub](https://github.com/fnzste/scanwatch-offline), ein Mirror liegt zusätzlich auf
+[Gitea](https://gitea.stecher.space/franz.stecher/scanwatch-offline).
 
 ## Installation mit Obtainium
 
 Jeder Push auf `main` mit einem `feat`/`fix`/…-Commit baut automatisch ein signiertes Release
-(siehe [Releases](https://gitea.stecher.space/franz.stecher/scanwatch-offline/releases)).
+(siehe [Releases](https://github.com/fnzste/scanwatch-offline/releases)).
 [Obtainium](https://github.com/ImranR98/Obtainium) holt die APK von dort und meldet Updates.
 
-### 1. Zugriffstoken in Gitea anlegen
+### App in Obtainium hinzufügen
 
-Das Repo ist privat, Obtainium braucht deshalb ein Token zum Lesen:
-
-1. Gitea → **Einstellungen → Anwendungen → Neuen Token erstellen**
-2. Name z. B. `obtainium`, Berechtigung **repository: Lesen** (`read:repository`), sonst nichts
-3. Token kopieren (wird nur einmal angezeigt)
-
-### 2. App in Obtainium hinzufügen
+Das Repo ist öffentlich, es wird **kein Zugriffstoken** benötigt.
 
 Auf dem Handy diesen Link öffnen – er startet Obtainium mit vorausgefüllter URL:
 
-[obtainium://add/https://gitea.stecher.space/franz.stecher/scanwatch-offline](obtainium://add/https://gitea.stecher.space/franz.stecher/scanwatch-offline)
+[obtainium://add/https://github.com/fnzste/scanwatch-offline](obtainium://add/https://github.com/fnzste/scanwatch-offline)
 
-Oder in Obtainium **„App hinzufügen“** und die Felder so ausfüllen. Voraussetzung ist **Obtainium 1.7.4 oder neuer**
-(ältere Versionen erkennen die URL selbst gehosteter Gitea/Forgejo-Server nicht richtig).
+Oder in Obtainium **„App hinzufügen“** und die App-Quell-URL `https://github.com/fnzste/scanwatch-offline`
+eintragen – Obtainium erkennt GitHub automatisch, eine Quelle muss nicht manuell gewählt werden.
 
 | Feld | Wert |
 |---|---|
-| App-Quell-URL | `https://gitea.stecher.space/franz.stecher/scanwatch-offline` |
-| Quelle überschreiben | **Forgejo (Codeberg)** (Gitea spricht dieselbe API) |
-| **ForgeJo-Zugangstoken** | das Token aus Schritt 1 – das Feld erscheint erst, *nachdem* „Forgejo (Codeberg)“ als Quelle gewählt ist (weiter unten im Formular) |
+| App-Quell-URL | `https://github.com/fnzste/scanwatch-offline` |
 | Vorabversionen einbeziehen | aus |
 | APK-Filter (Regex) | leer lassen (das Release enthält nur eine APK und die `.sha256`) |
 
@@ -53,6 +51,16 @@ Android installiert das eine nicht über das andere. Einmalig:
    (das Bluetooth-Bonding mit der Uhr bleibt erhalten)
 
 Danach kommen alle weiteren Releases als normales Update ohne Datenverlust.
+
+### Alternative: Installation über den Gitea-Mirror
+
+Der Gitea-Mirror ist privat, dort braucht Obtainium ein Zugriffstoken:
+
+1. Gitea → **Einstellungen → Anwendungen → Neuen Token erstellen**, Name z. B. `obtainium`,
+   Berechtigung **repository: Lesen** (`read:repository`), sonst nichts
+2. In Obtainium **„App hinzufügen“**, App-Quell-URL `https://gitea.stecher.space/franz.stecher/scanwatch-offline`,
+   Quelle überschreiben auf **Forgejo (Codeberg)** (Gitea spricht dieselbe API), dort das Token aus Schritt 1
+   eintragen (Feld erscheint erst nach Auswahl von „Forgejo (Codeberg)“). Voraussetzung: **Obtainium 1.7.4+**.
 
 ## Versionen
 
