@@ -1,18 +1,29 @@
 name: android
+
+# Every push to main: unit tests + signed release APK.
+# The version comes from the Conventional Commits since the last v* tag (.gitea/scripts/next-version.sh):
+# feat/build/perf/refactor -> minor, fix/ci -> patch, "!"/BREAKING CHANGE -> major.
+# If there is a bump, the workflow creates tag + GitHub release with the APK; otherwise (docs/chore/test only)
+# the APK is only kept as a run artifact with a -dev version.
+#
+# Shared build steps (SDK install, version, keystore, build+sign) live in mise.toml / mise-tasks/,
+# not here, so this file and .gitea/workflows/android.yaml stay thin and in sync. See AGENTS.md.
 on:
   push:
     branches: [main]
   workflow_dispatch:
+
+# Never compute two versions at the same time.
 concurrency:
   group: android-release
   cancel-in-progress: false
+
 permissions:
   contents: write
+
 env:
-  CMDLINE_TOOLS_URL: https://dl.google.com/android/repository/commandlinetools-linux-13114758_latest.zip
-  CMDLINE_TOOLS_SHA256: 7ec965280a073311c339e571cd5de778b9975026cfcbe79f2b1cdcb1e15317ee
-  SDK_PACKAGES: platform-tools platforms;android-37.0 build-tools;36.0.0
   TZ: UTC
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -20,62 +31,37 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 0   # tags + history for the version and the changelog
 
-      - name: Set up JDK 21
-        uses: actions/setup-java@v4
+      - name: Set up mise
+        uses: jdx/mise-action@v2
         with:
-          distribution: temurin
-          java-version: '21'
+          install: true
+
+      - name: Determine version
+        run: mise run version | tee -a "$GITHUB_ENV"
 
       - name: Install Android SDK
         run: |
           set -euo pipefail
           export ANDROID_HOME="$RUNNER_TEMP/android-sdk"
-          mkdir -p "$ANDROID_HOME/cmdline-tools"
-          curl -fsSLo "$RUNNER_TEMP/clt.zip" "$CMDLINE_TOOLS_URL"
-          echo "$CMDLINE_TOOLS_SHA256  $RUNNER_TEMP/clt.zip" | sha256sum -c -
-          unzip -q "$RUNNER_TEMP/clt.zip" -d "$RUNNER_TEMP/clt"
-          mv "$RUNNER_TEMP/clt/cmdline-tools" "$ANDROID_HOME/cmdline-tools/latest"
-          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
-          yes | "$SDKM" --licenses >/dev/null || true
-          "$SDKM" --install $SDK_PACKAGES >/dev/null
+          mise run android-sdk
           echo "ANDROID_HOME=$ANDROID_HOME" >> "$GITHUB_ENV"
-          echo "sdk.dir=$ANDROID_HOME" > android/local.properties
-
-      - name: Determine version
-        run: |
-          set -euo pipefail
-          bash .gitea/scripts/next-version.sh | tee -a "$GITHUB_ENV"
 
       - name: Decode signing keystore
         env:
           KEYSTORE_B64: ${{ secrets.SCANWATCH_KEYSTORE_B64 }}
-        run: |
-          set -euo pipefail
-          if [ -z "$KEYSTORE_B64" ]; then echo "::error::secret SCANWATCH_KEYSTORE_B64 missing"; exit 1; fi
-          umask 077
-          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.p12"
-          echo "SCANWATCH_KEYSTORE=$RUNNER_TEMP/release.p12" >> "$GITHUB_ENV"
+        run: mise run android-keystore
 
       - name: Test and build release APK
-        working-directory: android
         env:
           SCANWATCH_KEYSTORE_PASSWORD: ${{ secrets.SCANWATCH_KEYSTORE_PASSWORD }}
           SCANWATCH_KEY_ALIAS: scanwatch
-        run: |
-          set -euo pipefail
-          bash gradlew --no-daemon --console=plain -Dorg.gradle.java.home="$JAVA_HOME" \
-            -PappVersion="$VERSION" :app:testDebugUnitTest :app:assembleRelease
-          APK="$RUNNER_TEMP/scanwatch-offline-$VERSION.apk"
-          cp app/build/outputs/apk/release/app-release.apk "$APK"
-          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs "$APK" | grep -E 'Signer #1 certificate (DN|SHA-256)'
-          (cd "$RUNNER_TEMP" && sha256sum "$(basename "$APK")" > "$(basename "$APK").sha256")
-          echo "APK=$APK" >> "$GITHUB_ENV"
+        run: mise run android-build
 
       - name: Remove keystore
         if: always()
-        run: rm -f "$RUNNER_TEMP/release.p12"
+        run: rm -f "$SCANWATCH_KEYSTORE"
 
       - name: Upload APK as run artifact
         if: env.RELEASE != 'true'
@@ -91,7 +77,6 @@ jobs:
         run: |
           set -euo pipefail
           TAG="v$VERSION"
-          PREV="$(git describe --tags --abbrev=0 --match 'v[0-9]*' 2>/dev/null || true)"
-          if [ -n "$PREV" ]; then BODY="$(git log --format='- %s' --no-merges "$PREV..HEAD")"; else BODY="Erste Version."; fi
-          gh release create "$TAG" "$APK" "$APK.sha256" --title "$TAG" --notes "$BODY"
-          echo "Release $TAG created with $(basename "$APK")"
+          sha256sum "$APK" | awk '{print $1}' > "$APK.sha256.tmp" 2>/dev/null || true
+          gh release create "$TAG" "$APK" "$APK.sha256" \
+            --title "$TAG" --generate-notes
