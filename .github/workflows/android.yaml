@@ -87,20 +87,11 @@ jobs:
       - name: Create release
         if: env.RELEASE == 'true'
         env:
-          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
           TAG="v$VERSION"
-          SHA="$(git rev-parse HEAD)"
           PREV="$(git describe --tags --abbrev=0 --match 'v[0-9]*' 2>/dev/null || true)"
           if [ -n "$PREV" ]; then BODY="$(git log --format='- %s' --no-merges "$PREV..HEAD")"; else BODY="Erste Version."; fi
-          API="$GITHUB_API_URL/repos/$GITHUB_REPOSITORY"
-          REL="$(curl -fsS -X POST -H "Authorization: token $TOKEN" -H "Content-Type: application/json" \
-            --data "$(python3 -c 'import json,sys; print(json.dumps({"tag_name":sys.argv[1],"target_commitish":sys.argv[2],"name":sys.argv[1],"body":sys.argv[3]}))' "$TAG" "$SHA" "$BODY")" \
-            "$API/releases")"
-          ID="$(echo "$REL" | python3 -c 'import sys,json; print(json.load(sys.stdin)["id"])')"
-          for f in "$APK" "$APK.sha256"; do
-            curl -fsS -X POST -H "Authorization: token $TOKEN" -F "attachment=@$f" \
-             "$API/releases/$ID/assets?name=$(basename "$f")" >/dev/null
-          done
+          gh release create "$TAG" "$APK" "$APK.sha256" --title "$TAG" --notes "$BODY"
           echo "Release $TAG created with $(basename "$APK")"
